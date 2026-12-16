@@ -35,7 +35,9 @@
 ```
 
 The unsigned release APK is output to `app/build/outputs/apk/release/app-release-unsigned.apk`.
-It must be signed with your own keystore before it can be installed on a device.
+
+
+⚠️ **It must be signed with your own keystore before it can be installed on a device.**
 
 
 ## License
@@ -47,8 +49,15 @@ GNU General Public License v3.0 (GPL-3.0) — see [LICENSE](LICENSE).
 
 ## Liked the project?
 Donate to my at
--bch:-
+
+
+▪ bch:-
+
+
 bitcoincash:qzla6x8zprejnj2z4xyll78l7a0fccn2svxvwhg02q
--btc:-
+
+
+▪ btc:-
+
 
 bitcoin:bc1qvcyuhzwds0kn8prmd86jthw85mlqyevam8mdv9
