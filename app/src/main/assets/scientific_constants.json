@@ -1,0 +1,351 @@
+{
+  "data": [
+    {
+      "header": "Universal"
+    },
+    {
+      "code": "const_planck",
+      "symbol": "h",
+      "name": "Planck constant",
+      "value": 6.62607015e-34,
+      "unit": "Js"
+    },
+    {
+      "code": "const_planck_rationalized",
+      "symbol": "ℏ",
+      "name": "Planck constant,rationalized",
+      "value": 1.054571817646156e-34,
+      "unit": "Js"
+    },
+    {
+      "code": "const_speed_of_light_in_vacuum",
+      "symbol": "C₀",
+      "name": "Speed of light in vacuum",
+      "value": 299792458,
+      "unit": "ms<sup><small>-1</small></sup>"
+    },
+    {
+      "code": "const_electric",
+      "symbol": "ε₀",
+      "name": "Electric constant",
+      "value": 8.8541878128e-12,
+      "unit": "Fm<sup><small>-1</small></sup>"
+    },
+    {
+      "code": "const_magnetic",
+      "symbol": "µ₀",
+      "name": "Magnetic constant",
+      "value": 1.25663706212e-06,
+      "unit": "NA<sup><small>-2</small></sup>"
+    },
+    {
+      "code": "const_characteristic_impedance_of_vacuum",
+      "symbol": "Z₀",
+      "name": "Characteristic impedance of vacuum",
+      "value": 376.730313668,
+      "unit": "Ω"
+    },
+    {
+      "code": "const_netwonian_of_gravitation",
+      "symbol": "G",
+      "name": "Newtonian constant of gravitation",
+      "value": 6.6743e-11,
+      "unit": "m<sup><small>3</small></sup>kg<sup><small>-1</small></sup>s<sup><small>-2</small></sup>"
+    },
+    {
+      "code": "const_planck_length",
+      "symbol": "lP",
+      "name": "Planck length",
+      "value": 1.616255e-35,
+      "unit": "m"
+    },
+    {
+      "code": "const_planck_time",
+      "symbol": "tP",
+      "name": "Planck time",
+      "value": 5.391247e-44,
+      "unit": "s"
+    },
+    {
+      "header": "Electromagnetic"
+    },
+    {
+      "code": "const_nuclear_magneton",
+      "symbol": "µN",
+      "name": "Nuclear magneton",
+      "value": 5.0507837461e-27,
+      "unit": "JT<sup><small>-1</small></sup>"
+    },
+    {
+      "code": "const_bohr_magneton",
+      "symbol": "µB",
+      "name": "Bohr magneton",
+      "value": 9.2740100783e-24,
+      "unit": "JT<sup><small>-1</small></sup>"
+    },
+    {
+      "code": "const_elementary_charge",
+      "symbol": "e",
+      "name": "Elementary charge",
+      "value": 1.602176634e-19,
+      "unit": "C"
+    },
+    {
+      "code": "const_magnetic_flux_quantum",
+      "symbol": "φ₀",
+      "name": "Magnetic flux quantum",
+      "value": 2.067833848461929e-15,
+      "unit": "Wb"
+    },
+    {
+      "code": "const_conductance_quantum",
+      "symbol": "G₀",
+      "name": "Conductance quantum",
+      "value": 7.748091729863651e-05,
+      "unit": "S"
+    },
+    {
+      "code": "const_josephson",
+      "symbol": "Kⱼ",
+      "name": "Josephson constant",
+      "value": 4.835978484169836e+14,
+      "unit": "Hz V<sup><small>-1</small></sup>"
+    },
+    {
+      "code": "const_von_klitzing",
+      "symbol": "Rₖ",
+      "name": "Von Klitzing constant",
+      "value": 25812.80745930451,
+      "unit": "Ω"
+    },
+    {
+      "header": "Atomic&Nuclear"
+    },
+    {
+      "code": "const_proton_mass",
+      "symbol": "mp",
+      "name": "Proton mass",
+      "value": 1.67262192369e-27,
+      "unit": "kg"
+    },
+    {
+      "code": "const_neutron_mass",
+      "symbol": "mn",
+      "name": "Neutron mass",
+      "value": 1.67492749804e-27,
+      "unit": "kg"
+    },
+    {
+      "code": "const_electron_mass",
+      "symbol": "me",
+      "name": "Electron mass",
+      "value": 9.1093837015e-31,
+      "unit": "kg"
+    },
+    {
+      "code": "const_moun_mass",
+      "symbol": "mµ",
+      "name": "Muon mass",
+      "value": 1.883531627e-28,
+      "unit": "kg"
+    },
+    {
+      "code": "const_bohr_radius",
+      "symbol": "a₀",
+      "name": "Bohr radius",
+      "value": 5.29177210903e-11,
+      "unit": "m"
+    },
+    {
+      "code": "const_fine_structure",
+      "symbol": "α",
+      "name": "Fine-structure constant",
+      "value": 0.0072973525693,
+      "unit": ""
+    },
+    {
+      "code": "const_classicial_eletron_radius",
+      "symbol": "re",
+      "name": "Classical electron radius",
+      "value": 2.8179403262e-15,
+      "unit": "m"
+    },
+    {
+      "code": "const_compton_wavelength",
+      "symbol": "λc",
+      "name": "Compton wavelength",
+      "value": 2.42631023867e-12,
+      "unit": "m"
+    },
+    {
+      "code": "const_proton_gyromagnetic_ratio",
+      "symbol": "γp",
+      "name": "Proton gyromagnetic ratio",
+      "value": 267522187.44,
+      "unit": "s<sup><small>-1</small></sup>T<sup><small>-1</small></sup>"
+    },
+    {
+      "code": "const_proton_compton_wavelength",
+      "symbol": "λcp",
+      "name": "Proton Compton wavelength",
+      "value": 1.32140985539e-15,
+      "unit": "m"
+    },
+    {
+      "code": "const_neutron_compton_wavelength",
+      "symbol": "λcn",
+      "name": "Neutron Compton wavelength",
+      "value": 1.31959090581e-15,
+      "unit": "m"
+    },
+    {
+      "code": "const_rydberg",
+      "symbol": "R∞",
+      "name": "Rydberg constant",
+      "value": 10973731.56816,
+      "unit": "m<sup><small>-1</small></sup>"
+    },
+    {
+      "code": "const_proton_magnetic_moment",
+      "symbol": "µp",
+      "name": "Proton magnetic moment",
+      "value": 1.41060679736e-26,
+      "unit": "JT<sup><small>-1</small></sup>"
+    },
+    {
+      "code": "const_electron_magnetic_moment",
+      "symbol": "µe",
+      "name": "Electron magnetic moment",
+      "value": -9.2847647043e-24,
+      "unit": "JT<sup><small>-1</small></sup>"
+    },
+    {
+      "code": "const_neutron_magnetic_moment",
+      "symbol": "µn",
+      "name": "Neutron magnetic moment",
+      "value": -9.6623651e-27,
+      "unit": "JT<sup><small>-1</small></sup>"
+    },
+    {
+      "code": "const_moun_magnetic_moment",
+      "symbol": "µµ",
+      "name": "Muon magnetic moment",
+      "value": -4.4904483e-26,
+      "unit": "JT<sup><small>-1</small></sup>"
+    },
+    {
+      "code": "const_tau_mass",
+      "symbol": "mτ",
+      "name": "Tau mass",
+      "value": 3.16754e-27,
+      "unit": "kg"
+    },
+    {
+      "header": "Physico-Chem"
+    },
+    {
+      "code": "const_atomic_mass",
+      "symbol": "u",
+      "name": "Atomic mass constant",
+      "value": 1.6605390666e-27,
+      "unit": "kg"
+    },
+    {
+      "code": "const_faraday",
+      "symbol": "F",
+      "name": "Faraday constant",
+      "value": 96485.33212331,
+      "unit": "Cmol<sup><small>-1</small></sup>"
+    },
+    {
+      "code": "const_avogadro",
+      "symbol": "NA",
+      "name": "Avogadro constant",
+      "value": 6.02214076e+23,
+      "unit": "mol<sup><small>-1</small></sup>"
+    },
+    {
+      "code": "const_boltzmann",
+      "symbol": "k",
+      "name": "Boltzmann constant",
+      "value": 1.380649e-23,
+      "unit": "JK<sup><small>-1</small></sup>"
+    },
+    {
+      "code": "const_molar_volume_of_ideal",
+      "symbol": "Vm",
+      "name": "Molar volume of ideal",
+      "value": 0.02271095464148558,
+      "unit": "m<sup><small>3</small></sup>mol<sup><small>-1</small></sup>"
+    },
+    {
+      "code": "const_molar_gas",
+      "symbol": "R",
+      "name": "Molar gas constant",
+      "value": 8.31446261815324,
+      "unit": "Jmol<sup><small>-1</small></sup>K<sup><small>-1</small></sup>"
+    },
+    {
+      "code": "const_first_radiation",
+      "symbol": "C₁",
+      "name": "First radiation constant",
+      "value": 3.741771852192758e-16,
+      "unit": "Wm<sup><small>2</small></sup>"
+    },
+    {
+      "code": "const_second_radiation",
+      "symbol": "C₂",
+      "name": "Second radiation constant",
+      "value": 0.01438776877503934,
+      "unit": "mK"
+    },
+    {
+      "code": "const_stefan_boltzmann",
+      "symbol": "σ",
+      "name": "Stefan-Boltzmann constant",
+      "value": 5.670374419184429e-08,
+      "unit": "Wm<sup><small>-2</small></sup>K<sup><small>-4</small></sup>"
+    },
+    {
+      "header": "Adopted Values"
+    },
+    {
+      "code": "const_standard_acceleration_of_gravity",
+      "symbol": "g",
+      "name": "Standard acceleration of gravity",
+      "value": 9.80665,
+      "unit": "ms<sup><small>-2</small></sup>"
+    },
+    {
+      "code": "const_atm",
+      "symbol": "atm",
+      "name": "Standard atmosphere",
+      "value": 101325,
+      "unit": "Pa"
+    },
+    {
+      "code": "const_conventional_von_klitzing",
+      "symbol": "Rₖ₋₉₀",
+      "name": "Conventional value of von Klitzing constant",
+      "value": 25812.807,
+      "unit": "Ω"
+    },
+    {
+      "code": "const_conventional_josephson",
+      "symbol": "Kⱼ₋₉₀",
+      "name": "Conventional value of Josephson constant",
+      "value": 4.835979e+14,
+      "unit": "Hz V<sup><small>-1</small></sup>"
+    },
+    {
+      "header": "Other"
+    },
+    {
+      "code": "const_celsius_temperature",
+      "symbol": "t",
+      "name": "Celsius temperature",
+      "value": 273.15,
+      "unit": "K"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">fculate</string>
+    <string name="app_description">lightweight FOSS scientific calculator</string>
+</resources>

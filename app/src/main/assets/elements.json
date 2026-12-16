@@ -1,0 +1,8077 @@
+{
+ "schema": 1,
+ "sources": {
+  "komed3": "3a2ce0f05ff50cab25de3839cf082b2824d9d067",
+  "ciaaw": "2024",
+  "wikidata": "2026-10-24",
+  "nubase": "2020"
+ },
+ "elements": [
+  {
+   "z": 1,
+   "symbol": "H",
+   "name": "Hydrogen",
+   "period": 1,
+   "group": 1,
+   "block": "s",
+   "column": 1,
+   "row": 1,
+   "category": "reactive_nonmetal",
+   "atomicWeight": {
+    "kind": "interval",
+    "lower": "1.00784",
+    "upper": "1.00811",
+    "conventional": "1.0080",
+    "abridged": "1.0080",
+    "abridgedUncertainty": "0.0002"
+   },
+   "electronConfiguration": "1s1",
+   "shells": [
+    1
+   ],
+   "oxidationStates": [
+    -1,
+    1
+   ],
+   "electronegativityPauling": "2.2",
+   "ionizationEnergyKjMol": "1312.0494787094",
+   "atomicRadiusPm": "25",
+   "standardState": "gas",
+   "meltingPointK": "13.99",
+   "boilingPointK": "20.271",
+   "density": {
+    "value": "0.0899",
+    "unit": "g/L",
+    "phase": "gas"
+   },
+   "discovery": {
+    "year": 1766
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 1,
+     "mass": "1.007825031898",
+     "abundance": "99.9855"
+    },
+    {
+     "a": 2,
+     "mass": "2.014101777844",
+     "abundance": "0.0145"
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 2,
+   "symbol": "He",
+   "name": "Helium",
+   "period": 1,
+   "group": 18,
+   "block": "s",
+   "column": 18,
+   "row": 1,
+   "category": "noble_gas",
+   "atomicWeight": {
+    "kind": "value",
+    "value": "4.002602",
+    "uncertainty": "0.000002",
+    "abridged": "4.0026",
+    "abridgedUncertainty": "0.0001"
+   },
+   "electronConfiguration": "1s2",
+   "shells": [
+    2
+   ],
+   "ionizationEnergyKjMol": "2372.3223948",
+   "standardState": "gas",
+   "boilingPointK": "4.222",
+   "density": {
+    "value": "0.1785",
+    "unit": "g/L",
+    "phase": "gas"
+   },
+   "discovery": {
+    "year": 1895
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 3,
+     "mass": "3.01602932197",
+     "abundance": "0.0002"
+    },
+    {
+     "a": 4,
+     "mass": "4.00260325413",
+     "abundance": "99.9998"
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 3,
+   "symbol": "Li",
+   "name": "Lithium",
+   "period": 2,
+   "group": 1,
+   "block": "s",
+   "column": 1,
+   "row": 2,
+   "category": "alkali_metal",
+   "atomicWeight": {
+    "kind": "interval",
+    "lower": "6.938",
+    "upper": "6.997",
+    "conventional": "6.94",
+    "abridged": "6.94",
+    "abridgedUncertainty": "0.06"
+   },
+   "electronConfiguration": "[He] 2s1",
+   "shells": [
+    2,
+    1
+   ],
+   "oxidationStates": [
+    1
+   ],
+   "electronegativityPauling": "0.98",
+   "ionizationEnergyKjMol": "520.2214121",
+   "atomicRadiusPm": "152",
+   "standardState": "solid",
+   "meltingPointK": "453.65",
+   "boilingPointK": "1603",
+   "density": {
+    "value": "0.534",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "year": 1817
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 6,
+     "mass": "6.01512288742",
+     "abundance": "4.85"
+    },
+    {
+     "a": 7,
+     "mass": "7.01600343426",
+     "abundance": "95.15"
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 4,
+   "symbol": "Be",
+   "name": "Beryllium",
+   "period": 2,
+   "group": 2,
+   "block": "s",
+   "column": 2,
+   "row": 2,
+   "category": "alkaline_earth_metal",
+   "atomicWeight": {
+    "kind": "value",
+    "value": "9.0121831",
+    "uncertainty": "0.0000005",
+    "abridged": "9.0122",
+    "abridgedUncertainty": "0.0001"
+   },
+   "electronConfiguration": "[He] 2s2",
+   "shells": [
+    2,
+    2
+   ],
+   "oxidationStates": [
+    2
+   ],
+   "electronegativityPauling": "1.57",
+   "ionizationEnergyKjMol": "899.5037",
+   "atomicRadiusPm": "112",
+   "standardState": "solid",
+   "meltingPointK": "1560",
+   "boilingPointK": "2742",
+   "density": {
+    "value": "1.848",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "year": 1797
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 9,
+     "mass": "9.012183062",
+     "abundance": "100"
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 5,
+   "symbol": "B",
+   "name": "Boron",
+   "period": 2,
+   "group": 13,
+   "block": "p",
+   "column": 13,
+   "row": 2,
+   "category": "metalloid",
+   "atomicWeight": {
+    "kind": "interval",
+    "lower": "10.806",
+    "upper": "10.821",
+    "conventional": "10.81",
+    "abridged": "10.81",
+    "abridgedUncertainty": "0.02"
+   },
+   "electronConfiguration": "[He] 2s2 2p1",
+   "shells": [
+    2,
+    3
+   ],
+   "oxidationStates": [
+    1,
+    2,
+    3
+   ],
+   "electronegativityPauling": "2.04",
+   "ionizationEnergyKjMol": "800.6371",
+   "atomicRadiusPm": "90",
+   "standardState": "solid",
+   "meltingPointK": "2349",
+   "boilingPointK": "4200",
+   "density": {
+    "value": "2.35",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "year": 1808
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 10,
+     "mass": "10.012936862",
+     "abundance": "19.65"
+    },
+    {
+     "a": 11,
+     "mass": "11.009305166",
+     "abundance": "80.35"
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 6,
+   "symbol": "C",
+   "name": "Carbon",
+   "period": 2,
+   "group": 14,
+   "block": "p",
+   "column": 14,
+   "row": 2,
+   "category": "reactive_nonmetal",
+   "atomicWeight": {
+    "kind": "interval",
+    "lower": "12.0096",
+    "upper": "12.0116",
+    "conventional": "12.011",
+    "abridged": "12.011",
+    "abridgedUncertainty": "0.002"
+   },
+   "electronConfiguration": "[He] 2s2 2p2",
+   "shells": [
+    2,
+    4
+   ],
+   "oxidationStates": [
+    -4,
+    -3,
+    -2,
+    -1,
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "electronegativityPauling": "2.55",
+   "ionizationEnergyKjMol": "1086.4526",
+   "atomicRadiusPm": "70",
+   "standardState": "solid",
+   "sublimationPointK": "3915",
+   "density": {
+    "value": "2.26",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "ancient": true
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 12,
+     "mass": "12.000000",
+     "abundance": "98.94"
+    },
+    {
+     "a": 13,
+     "mass": "13.00335483534",
+     "abundance": "1.06"
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 7,
+   "symbol": "N",
+   "name": "Nitrogen",
+   "period": 2,
+   "group": 15,
+   "block": "p",
+   "column": 15,
+   "row": 2,
+   "category": "reactive_nonmetal",
+   "atomicWeight": {
+    "kind": "interval",
+    "lower": "14.00643",
+    "upper": "14.00728",
+    "conventional": "14.007",
+    "abridged": "14.007",
+    "abridgedUncertainty": "0.001"
+   },
+   "electronConfiguration": "[He] 2s2 2p3",
+   "shells": [
+    2,
+    5
+   ],
+   "oxidationStates": [
+    -3,
+    -2,
+    -1,
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "electronegativityPauling": "3.04",
+   "ionizationEnergyKjMol": "1402.330",
+   "atomicRadiusPm": "65",
+   "standardState": "gas",
+   "meltingPointK": "63.23",
+   "boilingPointK": "77.355",
+   "density": {
+    "value": "1.25",
+    "unit": "g/L",
+    "phase": "gas"
+   },
+   "discovery": {
+    "year": 1772
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 14,
+     "mass": "14.00307400425",
+     "abundance": "99.6205"
+    },
+    {
+     "a": 15,
+     "mass": "15.00010889827",
+     "abundance": "0.3795"
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 8,
+   "symbol": "O",
+   "name": "Oxygen",
+   "period": 2,
+   "group": 16,
+   "block": "p",
+   "column": 16,
+   "row": 2,
+   "category": "reactive_nonmetal",
+   "atomicWeight": {
+    "kind": "interval",
+    "lower": "15.99903",
+    "upper": "15.99977",
+    "conventional": "15.999",
+    "abridged": "15.999",
+    "abridgedUncertainty": "0.001"
+   },
+   "electronConfiguration": "[He] 2s2 2p4",
+   "shells": [
+    2,
+    6
+   ],
+   "oxidationStates": [
+    -2,
+    -1,
+    0,
+    1,
+    2
+   ],
+   "electronegativityPauling": "3.44",
+   "ionizationEnergyKjMol": "1313.9426",
+   "atomicRadiusPm": "60",
+   "standardState": "gas",
+   "meltingPointK": "54.36",
+   "boilingPointK": "90.188",
+   "density": {
+    "value": "1.429",
+    "unit": "g/L",
+    "phase": "gas"
+   },
+   "discovery": {
+    "year": 1774
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 16,
+     "mass": "15.99491461926",
+     "abundance": "99.757"
+    },
+    {
+     "a": 17,
+     "mass": "16.99913175595",
+     "abundance": "0.03835"
+    },
+    {
+     "a": 18,
+     "mass": "17.99915961214",
+     "abundance": "0.2045"
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 9,
+   "symbol": "F",
+   "name": "Fluorine",
+   "period": 2,
+   "group": 17,
+   "block": "p",
+   "column": 17,
+   "row": 2,
+   "category": "reactive_nonmetal",
+   "atomicWeight": {
+    "kind": "value",
+    "value": "18.998403162",
+    "uncertainty": "0.000000005",
+    "abridged": "18.998",
+    "abridgedUncertainty": "0.001"
+   },
+   "electronConfiguration": "[He] 2s2 2p5",
+   "shells": [
+    2,
+    7
+   ],
+   "oxidationStates": [
+    -1
+   ],
+   "electronegativityPauling": "3.98",
+   "ionizationEnergyKjMol": "1681.047",
+   "atomicRadiusPm": "50",
+   "standardState": "gas",
+   "meltingPointK": "53.48",
+   "boilingPointK": "85.03",
+   "density": {
+    "value": "1.6965",
+    "unit": "g/L",
+    "phase": "gas"
+   },
+   "discovery": {
+    "year": 1886
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 19,
+     "mass": "18.99840316207",
+     "abundance": "100"
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 10,
+   "symbol": "Ne",
+   "name": "Neon",
+   "period": 2,
+   "group": 18,
+   "block": "p",
+   "column": 18,
+   "row": 2,
+   "category": "noble_gas",
+   "atomicWeight": {
+    "kind": "value",
+    "value": "20.1797",
+    "uncertainty": "0.0006",
+    "abridged": "20.180",
+    "abridgedUncertainty": "0.001"
+   },
+   "electronConfiguration": "[He] 2s2 2p6",
+   "shells": [
+    2,
+    8
+   ],
+   "ionizationEnergyKjMol": "2080.662",
+   "standardState": "gas",
+   "meltingPointK": "24.56",
+   "boilingPointK": "27.104",
+   "density": {
+    "value": "0.9",
+    "unit": "g/L",
+    "phase": "gas"
+   },
+   "discovery": {
+    "year": 1898
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 20,
+     "mass": "19.99244017525",
+     "abundance": "90.48"
+    },
+    {
+     "a": 21,
+     "mass": "20.993846685",
+     "abundance": "0.27"
+    },
+    {
+     "a": 22,
+     "mass": "21.991385113",
+     "abundance": "9.25"
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 11,
+   "symbol": "Na",
+   "name": "Sodium",
+   "period": 3,
+   "group": 1,
+   "block": "s",
+   "column": 1,
+   "row": 3,
+   "category": "alkali_metal",
+   "atomicWeight": {
+    "kind": "value",
+    "value": "22.98976928",
+    "uncertainty": "0.00000002",
+    "abridged": "22.990",
+    "abridgedUncertainty": "0.001"
+   },
+   "electronConfiguration": "[Ne] 3s1",
+   "shells": [
+    2,
+    8,
+    1
+   ],
+   "oxidationStates": [
+    1
+   ],
+   "electronegativityPauling": "0.93",
+   "ionizationEnergyKjMol": "495.84554",
+   "atomicRadiusPm": "180",
+   "standardState": "solid",
+   "meltingPointK": "370.944",
+   "boilingPointK": "1156.09",
+   "density": {
+    "value": "0.968",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "year": 1807
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 23,
+     "mass": "22.98976928195",
+     "abundance": "100"
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 12,
+   "symbol": "Mg",
+   "name": "Magnesium",
+   "period": 3,
+   "group": 2,
+   "block": "s",
+   "column": 2,
+   "row": 3,
+   "category": "alkaline_earth_metal",
+   "atomicWeight": {
+    "kind": "interval",
+    "lower": "24.304",
+    "upper": "24.307",
+    "conventional": "24.305",
+    "abridged": "24.305",
+    "abridgedUncertainty": "0.002"
+   },
+   "electronConfiguration": "[Ne] 3s2",
+   "shells": [
+    2,
+    8,
+    2
+   ],
+   "oxidationStates": [
+    1,
+    2
+   ],
+   "electronegativityPauling": "1.31",
+   "ionizationEnergyKjMol": "737.7496",
+   "atomicRadiusPm": "150",
+   "standardState": "solid",
+   "meltingPointK": "923",
+   "boilingPointK": "1363",
+   "density": {
+    "value": "1.738",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "year": 1755
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 24,
+     "mass": "23.985041689",
+     "abundance": "78.965"
+    },
+    {
+     "a": 25,
+     "mass": "24.985836966",
+     "abundance": "10.011"
+    },
+    {
+     "a": 26,
+     "mass": "25.982592972",
+     "abundance": "11.025"
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 13,
+   "symbol": "Al",
+   "name": "Aluminium",
+   "period": 3,
+   "group": 13,
+   "block": "p",
+   "column": 13,
+   "row": 3,
+   "category": "post_transition_metal",
+   "atomicWeight": {
+    "kind": "value",
+    "value": "26.9815384",
+    "uncertainty": "0.0000003",
+    "abridged": "26.982",
+    "abridgedUncertainty": "0.001"
+   },
+   "electronConfiguration": "[Ne] 3s2 3p1",
+   "shells": [
+    2,
+    8,
+    3
+   ],
+   "oxidationStates": [
+    1,
+    2,
+    3
+   ],
+   "electronegativityPauling": "1.61",
+   "ionizationEnergyKjMol": "577.5389",
+   "atomicRadiusPm": "143",
+   "standardState": "solid",
+   "meltingPointK": "933.47",
+   "boilingPointK": "2743",
+   "density": {
+    "value": "2.6989",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "year": 1825
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 27,
+     "mass": "26.981538408",
+     "abundance": "100"
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 14,
+   "symbol": "Si",
+   "name": "Silicon",
+   "period": 3,
+   "group": 14,
+   "block": "p",
+   "column": 14,
+   "row": 3,
+   "category": "metalloid",
+   "atomicWeight": {
+    "kind": "interval",
+    "lower": "28.084",
+    "upper": "28.086",
+    "conventional": "28.085",
+    "abridged": "28.085",
+    "abridgedUncertainty": "0.001"
+   },
+   "electronConfiguration": "[Ne] 3s2 3p2",
+   "shells": [
+    2,
+    8,
+    4
+   ],
+   "oxidationStates": [
+    -4,
+    2,
+    4
+   ],
+   "electronegativityPauling": "1.9",
+   "ionizationEnergyKjMol": "786.518",
+   "atomicRadiusPm": "111",
+   "standardState": "solid",
+   "meltingPointK": "1687",
+   "boilingPointK": "3538",
+   "density": {
+    "value": "2.336",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "year": 1824
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 28,
+     "mass": "27.97692653442",
+     "abundance": "92.2545"
+    },
+    {
+     "a": 29,
+     "mass": "28.97649466434",
+     "abundance": "4.672"
+    },
+    {
+     "a": 30,
+     "mass": "29.973770137",
+     "abundance": "3.0735"
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 15,
+   "symbol": "P",
+   "name": "Phosphorus",
+   "period": 3,
+   "group": 15,
+   "block": "p",
+   "column": 15,
+   "row": 3,
+   "category": "reactive_nonmetal",
+   "atomicWeight": {
+    "kind": "value",
+    "value": "30.973761998",
+    "uncertainty": "0.000000005",
+    "abridged": "30.974",
+    "abridgedUncertainty": "0.001"
+   },
+   "electronConfiguration": "[Ne] 3s2 3p3",
+   "shells": [
+    2,
+    8,
+    5
+   ],
+   "oxidationStates": [
+    -3,
+    3,
+    4,
+    5
+   ],
+   "electronegativityPauling": "2.19",
+   "ionizationEnergyKjMol": "1011.8114",
+   "atomicRadiusPm": "100",
+   "standardState": "solid",
+   "meltingPointK": "317.3",
+   "boilingPointK": "553.7",
+   "density": {
+    "value": "1.83",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "year": 1669
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 31,
+     "mass": "30.97376199768",
+     "abundance": "100"
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 16,
+   "symbol": "S",
+   "name": "Sulfur",
+   "period": 3,
+   "group": 16,
+   "block": "p",
+   "column": 16,
+   "row": 3,
+   "category": "reactive_nonmetal",
+   "atomicWeight": {
+    "kind": "interval",
+    "lower": "32.059",
+    "upper": "32.076",
+    "conventional": "32.06",
+    "abridged": "32.06",
+    "abridgedUncertainty": "0.02"
+   },
+   "electronConfiguration": "[Ne] 3s2 3p4",
+   "shells": [
+    2,
+    8,
+    6
+   ],
+   "oxidationStates": [
+    -2,
+    -1,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "electronegativityPauling": "2.58",
+   "ionizationEnergyKjMol": "999.589652",
+   "atomicRadiusPm": "100",
+   "standardState": "solid",
+   "meltingPointK": "388.36",
+   "boilingPointK": "717.8",
+   "density": {
+    "value": "2.07",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "ancient": true
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 32,
+     "mass": "31.97207117354",
+     "abundance": "94.85"
+    },
+    {
+     "a": 33,
+     "mass": "32.97145890862",
+     "abundance": "0.763"
+    },
+    {
+     "a": 34,
+     "mass": "33.967867011",
+     "abundance": "4.365"
+    },
+    {
+     "a": 36,
+     "mass": "35.967080692",
+     "abundance": "0.0158"
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 17,
+   "symbol": "Cl",
+   "name": "Chlorine",
+   "period": 3,
+   "group": 17,
+   "block": "p",
+   "column": 17,
+   "row": 3,
+   "category": "reactive_nonmetal",
+   "atomicWeight": {
+    "kind": "interval",
+    "lower": "35.446",
+    "upper": "35.457",
+    "conventional": "35.45",
+    "abridged": "35.45",
+    "abridgedUncertainty": "0.01"
+   },
+   "electronConfiguration": "[Ne] 3s2 3p5",
+   "shells": [
+    2,
+    8,
+    7
+   ],
+   "oxidationStates": [
+    -1,
+    1,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "electronegativityPauling": "3.16",
+   "ionizationEnergyKjMol": "1251.1863",
+   "atomicRadiusPm": "100",
+   "standardState": "gas",
+   "meltingPointK": "171.6",
+   "boilingPointK": "239.11",
+   "density": {
+    "value": "3.215",
+    "unit": "g/L",
+    "phase": "gas"
+   },
+   "discovery": {
+    "year": 1774
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 35,
+     "mass": "34.968852694",
+     "abundance": "75.8"
+    },
+    {
+     "a": 37,
+     "mass": "36.965902573",
+     "abundance": "24.2"
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 18,
+   "symbol": "Ar",
+   "name": "Argon",
+   "period": 3,
+   "group": 18,
+   "block": "p",
+   "column": 18,
+   "row": 3,
+   "category": "noble_gas",
+   "atomicWeight": {
+    "kind": "interval",
+    "lower": "39.792",
+    "upper": "39.963",
+    "conventional": "39.95",
+    "abridged": "39.95",
+    "abridgedUncertainty": "0.16"
+   },
+   "electronConfiguration": "[Ne] 3s2 3p6",
+   "shells": [
+    2,
+    8,
+    8
+   ],
+   "ionizationEnergyKjMol": "1520.57137",
+   "standardState": "gas",
+   "meltingPointK": "83.81",
+   "boilingPointK": "87.302",
+   "density": {
+    "value": "1.784",
+    "unit": "g/L",
+    "phase": "gas"
+   },
+   "discovery": {
+    "year": 1894
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 36,
+     "mass": "35.967545106",
+     "abundance": "0.3336"
+    },
+    {
+     "a": 38,
+     "mass": "37.962732102",
+     "abundance": "0.0629"
+    },
+    {
+     "a": 40,
+     "mass": "39.96238312204",
+     "abundance": "99.6035"
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 19,
+   "symbol": "K",
+   "name": "Potassium",
+   "period": 4,
+   "group": 1,
+   "block": "s",
+   "column": 1,
+   "row": 4,
+   "category": "alkali_metal",
+   "atomicWeight": {
+    "kind": "value",
+    "value": "39.0983",
+    "uncertainty": "0.0001",
+    "abridged": "39.098",
+    "abridgedUncertainty": "0.001"
+   },
+   "electronConfiguration": "[Ar] 4s1",
+   "shells": [
+    2,
+    8,
+    8,
+    1
+   ],
+   "oxidationStates": [
+    -1,
+    1
+   ],
+   "electronegativityPauling": "0.82",
+   "ionizationEnergyKjMol": "418.810378",
+   "atomicRadiusPm": "227",
+   "standardState": "solid",
+   "meltingPointK": "336.7",
+   "boilingPointK": "1030.793",
+   "density": {
+    "value": "0.856",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "year": 1807
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 39,
+     "mass": "38.96370648482",
+     "abundance": "93.2581"
+    },
+    {
+     "a": 40,
+     "mass": "39.963998165",
+     "abundance": "0.0117",
+     "halfLife": {
+      "value": "1.248",
+      "unit": "Gy"
+     }
+    },
+    {
+     "a": 41,
+     "mass": "40.96182525611",
+     "abundance": "6.7302"
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 20,
+   "symbol": "Ca",
+   "name": "Calcium",
+   "period": 4,
+   "group": 2,
+   "block": "s",
+   "column": 2,
+   "row": 4,
+   "category": "alkaline_earth_metal",
+   "atomicWeight": {
+    "kind": "value",
+    "value": "40.078",
+    "uncertainty": "0.004",
+    "abridged": "40.078",
+    "abridgedUncertainty": "0.004"
+   },
+   "electronConfiguration": "[Ar] 4s2",
+   "shells": [
+    2,
+    8,
+    8,
+    2
+   ],
+   "oxidationStates": [
+    1,
+    2
+   ],
+   "electronegativityPauling": "1",
+   "ionizationEnergyKjMol": "589.82978287",
+   "atomicRadiusPm": "197",
+   "standardState": "solid",
+   "meltingPointK": "1115",
+   "boilingPointK": "1757",
+   "density": {
+    "value": "1.55",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "year": 1808
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 40,
+     "mass": "39.96259085",
+     "abundance": "96.941"
+    },
+    {
+     "a": 42,
+     "mass": "41.95861778",
+     "abundance": "0.647"
+    },
+    {
+     "a": 43,
+     "mass": "42.958766381",
+     "abundance": "0.135"
+    },
+    {
+     "a": 44,
+     "mass": "43.955481489",
+     "abundance": "2.086"
+    },
+    {
+     "a": 46,
+     "mass": "45.953687726",
+     "abundance": "0.004"
+    },
+    {
+     "a": 48,
+     "mass": "47.952522654",
+     "abundance": "0.187",
+     "halfLife": {
+      "value": "56",
+      "unit": "Ey"
+     }
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 21,
+   "symbol": "Sc",
+   "name": "Scandium",
+   "period": 4,
+   "group": 3,
+   "block": "d",
+   "column": 3,
+   "row": 4,
+   "category": "transition_metal",
+   "atomicWeight": {
+    "kind": "value",
+    "value": "44.955907",
+    "uncertainty": "0.000004",
+    "abridged": "44.956",
+    "abridgedUncertainty": "0.001"
+   },
+   "electronConfiguration": "[Ar] 3d1 4s2",
+   "shells": [
+    2,
+    8,
+    9,
+    2
+   ],
+   "oxidationStates": [
+    3
+   ],
+   "electronegativityPauling": "1.36",
+   "ionizationEnergyKjMol": "633.088",
+   "atomicRadiusPm": "162",
+   "standardState": "solid",
+   "meltingPointK": "1814",
+   "boilingPointK": "3109",
+   "density": {
+    "value": "2.985",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "year": 1879
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 45,
+     "mass": "44.955907051",
+     "abundance": "100"
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 22,
+   "symbol": "Ti",
+   "name": "Titanium",
+   "period": 4,
+   "group": 4,
+   "block": "d",
+   "column": 4,
+   "row": 4,
+   "category": "transition_metal",
+   "atomicWeight": {
+    "kind": "value",
+    "value": "47.867",
+    "uncertainty": "0.001",
+    "abridged": "47.867",
+    "abridgedUncertainty": "0.001"
+   },
+   "electronConfiguration": "[Ar] 3d2 4s2",
+   "shells": [
+    2,
+    8,
+    10,
+    2
+   ],
+   "oxidationStates": [
+    2,
+    3,
+    4
+   ],
+   "electronegativityPauling": "1.54",
+   "ionizationEnergyKjMol": "658.813",
+   "atomicRadiusPm": "147",
+   "standardState": "solid",
+   "meltingPointK": "1941",
+   "boilingPointK": "3560",
+   "density": {
+    "value": "4.5",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "year": 1791
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 46,
+     "mass": "45.952626356",
+     "abundance": "8.25"
+    },
+    {
+     "a": 47,
+     "mass": "46.951757491",
+     "abundance": "7.44"
+    },
+    {
+     "a": 48,
+     "mass": "47.947940677",
+     "abundance": "73.72"
+    },
+    {
+     "a": 49,
+     "mass": "48.947864391",
+     "abundance": "5.41"
+    },
+    {
+     "a": 50,
+     "mass": "49.944785622",
+     "abundance": "5.18"
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 23,
+   "symbol": "V",
+   "name": "Vanadium",
+   "period": 4,
+   "group": 5,
+   "block": "d",
+   "column": 5,
+   "row": 4,
+   "category": "transition_metal",
+   "atomicWeight": {
+    "kind": "value",
+    "value": "50.9415",
+    "uncertainty": "0.0001",
+    "abridged": "50.942",
+    "abridgedUncertainty": "0.001"
+   },
+   "electronConfiguration": "[Ar] 3d3 4s2",
+   "shells": [
+    2,
+    8,
+    11,
+    2
+   ],
+   "oxidationStates": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "electronegativityPauling": "1.63",
+   "ionizationEnergyKjMol": "650.9081",
+   "atomicRadiusPm": "134",
+   "standardState": "solid",
+   "meltingPointK": "2183",
+   "boilingPointK": "3680",
+   "density": {
+    "value": "6.11",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "year": 1801
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 50,
+     "mass": "49.947156681",
+     "abundance": "0.25",
+     "halfLife": {
+      "value": "271",
+      "unit": "Py"
+     }
+    },
+    {
+     "a": 51,
+     "mass": "50.943957664",
+     "abundance": "99.75"
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 24,
+   "symbol": "Cr",
+   "name": "Chromium",
+   "period": 4,
+   "group": 6,
+   "block": "d",
+   "column": 6,
+   "row": 4,
+   "category": "transition_metal",
+   "atomicWeight": {
+    "kind": "value",
+    "value": "51.9961",
+    "uncertainty": "0.0006",
+    "abridged": "51.996",
+    "abridgedUncertainty": "0.001"
+   },
+   "electronConfiguration": "[Ar] 3d5 4s1",
+   "shells": [
+    2,
+    8,
+    13,
+    1
+   ],
+   "oxidationStates": [
+    1,
+    2,
+    3,
+    6
+   ],
+   "electronegativityPauling": "1.66",
+   "ionizationEnergyKjMol": "652.869",
+   "atomicRadiusPm": "128",
+   "standardState": "solid",
+   "meltingPointK": "2180",
+   "boilingPointK": "2944",
+   "density": {
+    "value": "7.14",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "year": 1797
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 50,
+     "mass": "49.946042209",
+     "abundance": "4.345"
+    },
+    {
+     "a": 52,
+     "mass": "51.940504714",
+     "abundance": "83.789"
+    },
+    {
+     "a": 53,
+     "mass": "52.940646304",
+     "abundance": "9.501"
+    },
+    {
+     "a": 54,
+     "mass": "53.938877359",
+     "abundance": "2.365"
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 25,
+   "symbol": "Mn",
+   "name": "Manganese",
+   "period": 4,
+   "group": 7,
+   "block": "d",
+   "column": 7,
+   "row": 4,
+   "category": "transition_metal",
+   "atomicWeight": {
+    "kind": "value",
+    "value": "54.938043",
+    "uncertainty": "0.000002",
+    "abridged": "54.938",
+    "abridgedUncertainty": "0.001"
+   },
+   "electronConfiguration": "[Ar] 3d5 4s2",
+   "shells": [
+    2,
+    8,
+    13,
+    2
+   ],
+   "oxidationStates": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "electronegativityPauling": "1.55",
+   "ionizationEnergyKjMol": "717.27562",
+   "atomicRadiusPm": "127",
+   "standardState": "solid",
+   "meltingPointK": "1519",
+   "boilingPointK": "2334",
+   "density": {
+    "value": "7.43",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "year": 1774
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 55,
+     "mass": "54.93804304",
+     "abundance": "100"
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 26,
+   "symbol": "Fe",
+   "name": "Iron",
+   "period": 4,
+   "group": 8,
+   "block": "d",
+   "column": 8,
+   "row": 4,
+   "category": "transition_metal",
+   "atomicWeight": {
+    "kind": "value",
+    "value": "55.845",
+    "uncertainty": "0.002",
+    "abridged": "55.845",
+    "abridgedUncertainty": "0.002"
+   },
+   "electronConfiguration": "[Ar] 3d6 4s2",
+   "shells": [
+    2,
+    8,
+    14,
+    2
+   ],
+   "oxidationStates": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "electronegativityPauling": "1.83",
+   "ionizationEnergyKjMol": "762.47226",
+   "atomicRadiusPm": "126",
+   "standardState": "solid",
+   "meltingPointK": "1811",
+   "boilingPointK": "3134",
+   "density": {
+    "value": "7.874",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "ancient": true
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 54,
+     "mass": "53.939608189",
+     "abundance": "5.845"
+    },
+    {
+     "a": 56,
+     "mass": "55.934935537",
+     "abundance": "91.754"
+    },
+    {
+     "a": 57,
+     "mass": "56.93539195",
+     "abundance": "2.119"
+    },
+    {
+     "a": 58,
+     "mass": "57.933273575",
+     "abundance": "0.282"
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 27,
+   "symbol": "Co",
+   "name": "Cobalt",
+   "period": 4,
+   "group": 9,
+   "block": "d",
+   "column": 9,
+   "row": 4,
+   "category": "transition_metal",
+   "atomicWeight": {
+    "kind": "value",
+    "value": "58.933194",
+    "uncertainty": "0.000003",
+    "abridged": "58.933",
+    "abridgedUncertainty": "0.001"
+   },
+   "electronConfiguration": "[Ar] 3d7 4s2",
+   "shells": [
+    2,
+    8,
+    15,
+    2
+   ],
+   "oxidationStates": [
+    2,
+    3
+   ],
+   "electronegativityPauling": "1.88",
+   "ionizationEnergyKjMol": "760.402",
+   "atomicRadiusPm": "125",
+   "standardState": "solid",
+   "meltingPointK": "1768",
+   "boilingPointK": "3200",
+   "density": {
+    "value": "8.9",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "year": 1735
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 59,
+     "mass": "58.933193524",
+     "abundance": "100"
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 28,
+   "symbol": "Ni",
+   "name": "Nickel",
+   "period": 4,
+   "group": 10,
+   "block": "d",
+   "column": 10,
+   "row": 4,
+   "category": "transition_metal",
+   "atomicWeight": {
+    "kind": "value",
+    "value": "58.6934",
+    "uncertainty": "0.0004",
+    "abridged": "58.693",
+    "abridgedUncertainty": "0.001"
+   },
+   "electronConfiguration": "[Ar] 3d8 4s2",
+   "shells": [
+    2,
+    8,
+    16,
+    2
+   ],
+   "oxidationStates": [
+    -1,
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "electronegativityPauling": "1.91",
+   "ionizationEnergyKjMol": "737.1362",
+   "atomicRadiusPm": "124",
+   "standardState": "solid",
+   "meltingPointK": "1728",
+   "boilingPointK": "3003",
+   "density": {
+    "value": "8.908",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "year": 1751
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 58,
+     "mass": "57.93534165",
+     "abundance": "68.0769"
+    },
+    {
+     "a": 60,
+     "mass": "59.930785129",
+     "abundance": "26.2231"
+    },
+    {
+     "a": 61,
+     "mass": "60.931054819",
+     "abundance": "1.1399"
+    },
+    {
+     "a": 62,
+     "mass": "61.928344753",
+     "abundance": "3.6345"
+    },
+    {
+     "a": 64,
+     "mass": "63.927966228",
+     "abundance": "0.9256"
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 29,
+   "symbol": "Cu",
+   "name": "Copper",
+   "period": 4,
+   "group": 11,
+   "block": "d",
+   "column": 11,
+   "row": 4,
+   "category": "transition_metal",
+   "atomicWeight": {
+    "kind": "value",
+    "value": "63.546",
+    "uncertainty": "0.003",
+    "abridged": "63.546",
+    "abridgedUncertainty": "0.003"
+   },
+   "electronConfiguration": "[Ar] 3d10 4s1",
+   "shells": [
+    2,
+    8,
+    18,
+    1
+   ],
+   "oxidationStates": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "electronegativityPauling": "1.9",
+   "ionizationEnergyKjMol": "745.482",
+   "atomicRadiusPm": "128",
+   "standardState": "solid",
+   "meltingPointK": "1357.77",
+   "boilingPointK": "2835",
+   "density": {
+    "value": "8.92",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "ancient": true
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 63,
+     "mass": "62.929597119",
+     "abundance": "69.15"
+    },
+    {
+     "a": 65,
+     "mass": "64.927789476",
+     "abundance": "30.85"
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 30,
+   "symbol": "Zn",
+   "name": "Zinc",
+   "period": 4,
+   "group": 12,
+   "block": "d",
+   "column": 12,
+   "row": 4,
+   "category": "transition_metal",
+   "atomicWeight": {
+    "kind": "value",
+    "value": "65.38",
+    "uncertainty": "0.02",
+    "abridged": "65.38",
+    "abridgedUncertainty": "0.02"
+   },
+   "electronConfiguration": "[Ar] 3d10 4s2",
+   "shells": [
+    2,
+    8,
+    18,
+    2
+   ],
+   "oxidationStates": [
+    2
+   ],
+   "electronegativityPauling": "1.65",
+   "ionizationEnergyKjMol": "906.4022",
+   "atomicRadiusPm": "134",
+   "standardState": "solid",
+   "meltingPointK": "692.68",
+   "boilingPointK": "1180",
+   "density": {
+    "value": "7.14",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "ancient": true
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 64,
+     "mass": "63.929141776",
+     "abundance": "49.17"
+    },
+    {
+     "a": 66,
+     "mass": "65.926033639",
+     "abundance": "27.73"
+    },
+    {
+     "a": 67,
+     "mass": "66.927127422",
+     "abundance": "4.04"
+    },
+    {
+     "a": 68,
+     "mass": "67.924844232",
+     "abundance": "18.45"
+    },
+    {
+     "a": 70,
+     "mass": "69.925319175",
+     "abundance": "0.61"
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 31,
+   "symbol": "Ga",
+   "name": "Gallium",
+   "period": 4,
+   "group": 13,
+   "block": "p",
+   "column": 13,
+   "row": 4,
+   "category": "post_transition_metal",
+   "atomicWeight": {
+    "kind": "value",
+    "value": "69.723",
+    "uncertainty": "0.001",
+    "abridged": "69.723",
+    "abridgedUncertainty": "0.001"
+   },
+   "electronConfiguration": "[Ar] 3d10 4s2 4p1",
+   "shells": [
+    2,
+    8,
+    18,
+    3
+   ],
+   "oxidationStates": [
+    3
+   ],
+   "electronegativityPauling": "1.81",
+   "ionizationEnergyKjMol": "578.8446",
+   "atomicRadiusPm": "135",
+   "standardState": "solid",
+   "meltingPointK": "302.9146",
+   "boilingPointK": "2673",
+   "density": {
+    "value": "5.904",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "year": 1875
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 69,
+     "mass": "68.925573528",
+     "abundance": "60.108"
+    },
+    {
+     "a": 71,
+     "mass": "70.924702554",
+     "abundance": "39.892"
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 32,
+   "symbol": "Ge",
+   "name": "Germanium",
+   "period": 4,
+   "group": 14,
+   "block": "p",
+   "column": 14,
+   "row": 4,
+   "category": "metalloid",
+   "atomicWeight": {
+    "kind": "value",
+    "value": "72.630",
+    "uncertainty": "0.008",
+    "abridged": "72.630",
+    "abridgedUncertainty": "0.008"
+   },
+   "electronConfiguration": "[Ar] 3d10 4s2 4p2",
+   "shells": [
+    2,
+    8,
+    18,
+    4
+   ],
+   "oxidationStates": [
+    -4,
+    2,
+    4
+   ],
+   "electronegativityPauling": "2.01",
+   "ionizationEnergyKjMol": "762.1796",
+   "atomicRadiusPm": "122",
+   "standardState": "solid",
+   "meltingPointK": "1211.4",
+   "boilingPointK": "3106",
+   "density": {
+    "value": "5.323",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "year": 1886
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 70,
+     "mass": "69.924248542",
+     "abundance": "20.52"
+    },
+    {
+     "a": 72,
+     "mass": "71.922075824",
+     "abundance": "27.45"
+    },
+    {
+     "a": 73,
+     "mass": "72.923458954",
+     "abundance": "7.76"
+    },
+    {
+     "a": 74,
+     "mass": "73.92117776",
+     "abundance": "36.52"
+    },
+    {
+     "a": 76,
+     "mass": "75.921402725",
+     "abundance": "7.75",
+     "halfLife": {
+      "value": "1.88",
+      "unit": "Zy"
+     }
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 33,
+   "symbol": "As",
+   "name": "Arsenic",
+   "period": 4,
+   "group": 15,
+   "block": "p",
+   "column": 15,
+   "row": 4,
+   "category": "metalloid",
+   "atomicWeight": {
+    "kind": "value",
+    "value": "74.921595",
+    "uncertainty": "0.000006",
+    "abridged": "74.922",
+    "abridgedUncertainty": "0.001"
+   },
+   "electronConfiguration": "[Ar] 3d10 4s2 4p3",
+   "shells": [
+    2,
+    8,
+    18,
+    5
+   ],
+   "oxidationStates": [
+    -3,
+    3,
+    5
+   ],
+   "electronegativityPauling": "2.18",
+   "ionizationEnergyKjMol": "944.451",
+   "atomicRadiusPm": "119",
+   "standardState": "solid",
+   "sublimationPointK": "887",
+   "density": {
+    "value": "5.73",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "ancient": true
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 75,
+     "mass": "74.921594562",
+     "abundance": "100"
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 34,
+   "symbol": "Se",
+   "name": "Selenium",
+   "period": 4,
+   "group": 16,
+   "block": "p",
+   "column": 16,
+   "row": 4,
+   "category": "reactive_nonmetal",
+   "atomicWeight": {
+    "kind": "value",
+    "value": "78.971",
+    "uncertainty": "0.008",
+    "abridged": "78.971",
+    "abridgedUncertainty": "0.008"
+   },
+   "electronConfiguration": "[Ar] 3d10 4s2 4p4",
+   "shells": [
+    2,
+    8,
+    18,
+    6
+   ],
+   "oxidationStates": [
+    -2,
+    2,
+    4,
+    6
+   ],
+   "electronegativityPauling": "2.55",
+   "ionizationEnergyKjMol": "940.9605",
+   "atomicRadiusPm": "120",
+   "standardState": "solid",
+   "meltingPointK": "494",
+   "boilingPointK": "958",
+   "density": {
+    "value": "4.819",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "year": 1817
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 74,
+     "mass": "73.922475933",
+     "abundance": "0.86"
+    },
+    {
+     "a": 76,
+     "mass": "75.919213702",
+     "abundance": "9.23"
+    },
+    {
+     "a": 77,
+     "mass": "76.91991415",
+     "abundance": "7.6"
+    },
+    {
+     "a": 78,
+     "mass": "77.917309244",
+     "abundance": "23.69"
+    },
+    {
+     "a": 80,
+     "mass": "79.916521761",
+     "abundance": "49.8"
+    },
+    {
+     "a": 82,
+     "mass": "81.916699531",
+     "abundance": "8.82",
+     "halfLife": {
+      "value": "87.6",
+      "unit": "Ey"
+     }
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 35,
+   "symbol": "Br",
+   "name": "Bromine",
+   "period": 4,
+   "group": 17,
+   "block": "p",
+   "column": 17,
+   "row": 4,
+   "category": "reactive_nonmetal",
+   "atomicWeight": {
+    "kind": "interval",
+    "lower": "79.901",
+    "upper": "79.907",
+    "conventional": "79.904",
+    "abridged": "79.904",
+    "abridgedUncertainty": "0.003"
+   },
+   "electronConfiguration": "[Ar] 3d10 4s2 4p5",
+   "shells": [
+    2,
+    8,
+    18,
+    7
+   ],
+   "oxidationStates": [
+    -1,
+    1,
+    3,
+    5,
+    7
+   ],
+   "electronegativityPauling": "2.96",
+   "ionizationEnergyKjMol": "1139.859",
+   "atomicRadiusPm": "120",
+   "standardState": "liquid",
+   "meltingPointK": "265.8",
+   "boilingPointK": "332",
+   "density": {
+    "value": "3.12",
+    "unit": "g/cm3",
+    "phase": "liquid"
+   },
+   "discovery": {
+    "year": 1826
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 79,
+     "mass": "78.918337574",
+     "abundance": "50.65"
+    },
+    {
+     "a": 81,
+     "mass": "80.916288197",
+     "abundance": "49.35"
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 36,
+   "symbol": "Kr",
+   "name": "Krypton",
+   "period": 4,
+   "group": 18,
+   "block": "p",
+   "column": 18,
+   "row": 4,
+   "category": "noble_gas",
+   "atomicWeight": {
+    "kind": "value",
+    "value": "83.798",
+    "uncertainty": "0.002",
+    "abridged": "83.798",
+    "abridgedUncertainty": "0.002"
+   },
+   "electronConfiguration": "[Ar] 3d10 4s2 4p6",
+   "shells": [
+    2,
+    8,
+    18,
+    8
+   ],
+   "oxidationStates": [
+    2
+   ],
+   "electronegativityPauling": "3",
+   "ionizationEnergyKjMol": "1350.75657",
+   "standardState": "gas",
+   "meltingPointK": "115.78",
+   "boilingPointK": "119.93",
+   "density": {
+    "value": "3.7491",
+    "unit": "g/L",
+    "phase": "gas"
+   },
+   "discovery": {
+    "year": 1898
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 78,
+     "mass": "77.920366341",
+     "abundance": "0.355"
+    },
+    {
+     "a": 80,
+     "mass": "79.91637794",
+     "abundance": "2.286"
+    },
+    {
+     "a": 82,
+     "mass": "81.91348115368",
+     "abundance": "11.593"
+    },
+    {
+     "a": 83,
+     "mass": "82.914126516",
+     "abundance": "11.5"
+    },
+    {
+     "a": 84,
+     "mass": "83.91149772708",
+     "abundance": "56.987"
+    },
+    {
+     "a": 86,
+     "mass": "85.91061062468",
+     "abundance": "17.279"
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 37,
+   "symbol": "Rb",
+   "name": "Rubidium",
+   "period": 5,
+   "group": 1,
+   "block": "s",
+   "column": 1,
+   "row": 5,
+   "category": "alkali_metal",
+   "atomicWeight": {
+    "kind": "value",
+    "value": "85.4678",
+    "uncertainty": "0.0003",
+    "abridged": "85.468",
+    "abridgedUncertainty": "0.001"
+   },
+   "electronConfiguration": "[Kr] 5s1",
+   "shells": [
+    2,
+    8,
+    18,
+    8,
+    1
+   ],
+   "oxidationStates": [
+    -1,
+    1
+   ],
+   "electronegativityPauling": "0.82",
+   "ionizationEnergyKjMol": "403.0316",
+   "atomicRadiusPm": "248",
+   "standardState": "solid",
+   "meltingPointK": "312.45",
+   "boilingPointK": "961",
+   "density": {
+    "value": "1.532",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "year": 1861
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 85,
+     "mass": "84.91178973604",
+     "abundance": "72.17"
+    },
+    {
+     "a": 87,
+     "mass": "86.909180529",
+     "abundance": "27.83",
+     "halfLife": {
+      "value": "49.7",
+      "unit": "Gy"
+     }
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 38,
+   "symbol": "Sr",
+   "name": "Strontium",
+   "period": 5,
+   "group": 2,
+   "block": "s",
+   "column": 2,
+   "row": 5,
+   "category": "alkaline_earth_metal",
+   "atomicWeight": {
+    "kind": "value",
+    "value": "87.62",
+    "uncertainty": "0.01",
+    "abridged": "87.62",
+    "abridgedUncertainty": "0.01"
+   },
+   "electronConfiguration": "[Kr] 5s2",
+   "shells": [
+    2,
+    8,
+    18,
+    8,
+    2
+   ],
+   "oxidationStates": [
+    2
+   ],
+   "electronegativityPauling": "0.95",
+   "ionizationEnergyKjMol": "549.47117",
+   "atomicRadiusPm": "215",
+   "standardState": "solid",
+   "meltingPointK": "1050",
+   "boilingPointK": "1650",
+   "density": {
+    "value": "2.63",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "year": 1790
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 84,
+     "mass": "83.913419118",
+     "abundance": "0.56"
+    },
+    {
+     "a": 86,
+     "mass": "85.90926072473",
+     "abundance": "9.86"
+    },
+    {
+     "a": 87,
+     "mass": "86.90887749454",
+     "abundance": "7"
+    },
+    {
+     "a": 88,
+     "mass": "87.905612253",
+     "abundance": "82.58"
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 39,
+   "symbol": "Y",
+   "name": "Yttrium",
+   "period": 5,
+   "group": 3,
+   "block": "d",
+   "column": 3,
+   "row": 5,
+   "category": "transition_metal",
+   "atomicWeight": {
+    "kind": "value",
+    "value": "88.905838",
+    "uncertainty": "0.000002",
+    "abridged": "88.906",
+    "abridgedUncertainty": "0.001"
+   },
+   "electronConfiguration": "[Kr] 4d1 5s2",
+   "shells": [
+    2,
+    8,
+    18,
+    9,
+    2
+   ],
+   "oxidationStates": [
+    3
+   ],
+   "electronegativityPauling": "1.22",
+   "ionizationEnergyKjMol": "599.874",
+   "atomicRadiusPm": "180",
+   "standardState": "solid",
+   "meltingPointK": "1799",
+   "boilingPointK": "3203",
+   "density": {
+    "value": "4.472",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "year": 1794
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 89,
+     "mass": "88.905838156",
+     "abundance": "100"
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 40,
+   "symbol": "Zr",
+   "name": "Zirconium",
+   "period": 5,
+   "group": 4,
+   "block": "d",
+   "column": 4,
+   "row": 5,
+   "category": "transition_metal",
+   "atomicWeight": {
+    "kind": "value",
+    "value": "91.222",
+    "uncertainty": "0.003",
+    "abridged": "91.222",
+    "abridgedUncertainty": "0.003"
+   },
+   "electronConfiguration": "[Kr] 4d2 5s2",
+   "shells": [
+    2,
+    8,
+    18,
+    10,
+    2
+   ],
+   "oxidationStates": [
+    2,
+    4
+   ],
+   "electronegativityPauling": "1.33",
+   "ionizationEnergyKjMol": "640.0959",
+   "atomicRadiusPm": "160",
+   "standardState": "solid",
+   "meltingPointK": "2125",
+   "boilingPointK": "4650",
+   "density": {
+    "value": "6.501",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "year": 1789
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 90,
+     "mass": "89.904698755",
+     "abundance": "51.45"
+    },
+    {
+     "a": 91,
+     "mass": "90.905640205",
+     "abundance": "11.22"
+    },
+    {
+     "a": 92,
+     "mass": "91.905035336",
+     "abundance": "17.15"
+    },
+    {
+     "a": 94,
+     "mass": "93.906312523",
+     "abundance": "17.38"
+    },
+    {
+     "a": 96,
+     "mass": "95.908277615",
+     "abundance": "2.8",
+     "halfLife": {
+      "value": "23.4",
+      "unit": "Ey"
+     }
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 41,
+   "symbol": "Nb",
+   "name": "Niobium",
+   "period": 5,
+   "group": 5,
+   "block": "d",
+   "column": 5,
+   "row": 5,
+   "category": "transition_metal",
+   "atomicWeight": {
+    "kind": "value",
+    "value": "92.90637",
+    "uncertainty": "0.00001",
+    "abridged": "92.906",
+    "abridgedUncertainty": "0.001"
+   },
+   "electronConfiguration": "[Kr] 4d4 5s1",
+   "shells": [
+    2,
+    8,
+    18,
+    12,
+    1
+   ],
+   "oxidationStates": [
+    2,
+    4,
+    5
+   ],
+   "electronegativityPauling": "1.6",
+   "ionizationEnergyKjMol": "652.130",
+   "atomicRadiusPm": "146",
+   "standardState": "solid",
+   "meltingPointK": "2750",
+   "boilingPointK": "5017",
+   "density": {
+    "value": "8.57",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "year": 1801
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 93,
+     "mass": "92.90637317",
+     "abundance": "100"
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 42,
+   "symbol": "Mo",
+   "name": "Molybdenum",
+   "period": 5,
+   "group": 6,
+   "block": "d",
+   "column": 6,
+   "row": 5,
+   "category": "transition_metal",
+   "atomicWeight": {
+    "kind": "value",
+    "value": "95.95",
+    "uncertainty": "0.01",
+    "abridged": "95.95",
+    "abridgedUncertainty": "0.01"
+   },
+   "electronConfiguration": "[Kr] 4d5 5s1",
+   "shells": [
+    2,
+    8,
+    18,
+    13,
+    1
+   ],
+   "oxidationStates": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "electronegativityPauling": "2.16",
+   "ionizationEnergyKjMol": "684.315",
+   "atomicRadiusPm": "139",
+   "standardState": "solid",
+   "meltingPointK": "2896",
+   "boilingPointK": "4912",
+   "density": {
+    "value": "10.28",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "year": 1778
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 92,
+     "mass": "91.906807153",
+     "abundance": "14.649"
+    },
+    {
+     "a": 94,
+     "mass": "93.905083586",
+     "abundance": "9.187"
+    },
+    {
+     "a": 95,
+     "mass": "94.905837436",
+     "abundance": "15.873"
+    },
+    {
+     "a": 96,
+     "mass": "95.90467477",
+     "abundance": "16.673"
+    },
+    {
+     "a": 97,
+     "mass": "96.906016903",
+     "abundance": "9.582"
+    },
+    {
+     "a": 98,
+     "mass": "97.905403609",
+     "abundance": "24.292"
+    },
+    {
+     "a": 100,
+     "mass": "99.907467982",
+     "abundance": "9.744",
+     "halfLife": {
+      "value": "7.07",
+      "unit": "Ey"
+     }
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 43,
+   "symbol": "Tc",
+   "name": "Technetium",
+   "period": 5,
+   "group": 7,
+   "block": "d",
+   "column": 7,
+   "row": 5,
+   "category": "transition_metal",
+   "atomicWeight": {
+    "kind": "massNumber",
+    "massNumber": 97
+   },
+   "electronConfiguration": "[Kr] 4d5 5s2",
+   "shells": [
+    2,
+    8,
+    18,
+    13,
+    2
+   ],
+   "oxidationStates": [
+    -3,
+    -1,
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "electronegativityPauling": "1.9",
+   "ionizationEnergyKjMol": "686.916",
+   "atomicRadiusPm": "136",
+   "standardState": "solid",
+   "meltingPointK": "2430",
+   "boilingPointK": "4538",
+   "density": {
+    "value": "11.5",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "year": 1937
+   },
+   "occurrence": "from_decay",
+   "radioactive": true,
+   "isotopes": [
+    {
+     "a": 97,
+     "mass": "96.90636072",
+     "halfLife": {
+      "value": "4.21",
+      "unit": "My"
+     }
+    },
+    {
+     "a": 98,
+     "mass": "97.907211206",
+     "halfLife": {
+      "value": "4.2",
+      "unit": "My"
+     }
+    },
+    {
+     "a": 99,
+     "mass": "98.906249681",
+     "halfLife": {
+      "value": "211.1",
+      "unit": "ky"
+     }
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 44,
+   "symbol": "Ru",
+   "name": "Ruthenium",
+   "period": 5,
+   "group": 8,
+   "block": "d",
+   "column": 8,
+   "row": 5,
+   "category": "transition_metal",
+   "atomicWeight": {
+    "kind": "value",
+    "value": "101.07",
+    "uncertainty": "0.02",
+    "abridged": "101.07",
+    "abridgedUncertainty": "0.02"
+   },
+   "electronConfiguration": "[Kr] 4d7 5s1",
+   "shells": [
+    2,
+    8,
+    18,
+    15,
+    1
+   ],
+   "oxidationStates": [
+    2,
+    3,
+    4,
+    6,
+    8
+   ],
+   "electronegativityPauling": "2.2",
+   "ionizationEnergyKjMol": "710.18",
+   "atomicRadiusPm": "134",
+   "standardState": "solid",
+   "meltingPointK": "2607",
+   "boilingPointK": "4423",
+   "density": {
+    "value": "12.37",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "year": 1844
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 96,
+     "mass": "95.90758891",
+     "abundance": "5.54"
+    },
+    {
+     "a": 98,
+     "mass": "97.905286709",
+     "abundance": "1.87"
+    },
+    {
+     "a": 99,
+     "mass": "98.905930284",
+     "abundance": "12.76"
+    },
+    {
+     "a": 100,
+     "mass": "99.90421046",
+     "abundance": "12.6"
+    },
+    {
+     "a": 101,
+     "mass": "100.905573086",
+     "abundance": "17.06"
+    },
+    {
+     "a": 102,
+     "mass": "101.904340312",
+     "abundance": "31.55"
+    },
+    {
+     "a": 104,
+     "mass": "103.905425312",
+     "abundance": "18.62"
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 45,
+   "symbol": "Rh",
+   "name": "Rhodium",
+   "period": 5,
+   "group": 9,
+   "block": "d",
+   "column": 9,
+   "row": 5,
+   "category": "transition_metal",
+   "atomicWeight": {
+    "kind": "value",
+    "value": "102.90549",
+    "uncertainty": "0.00002",
+    "abridged": "102.91",
+    "abridgedUncertainty": "0.01"
+   },
+   "electronConfiguration": "[Kr] 4d8 5s1",
+   "shells": [
+    2,
+    8,
+    18,
+    16,
+    1
+   ],
+   "oxidationStates": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "electronegativityPauling": "2.28",
+   "ionizationEnergyKjMol": "719.67",
+   "atomicRadiusPm": "134",
+   "standardState": "solid",
+   "meltingPointK": "2237",
+   "boilingPointK": "3968",
+   "density": {
+    "value": "12.38",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "year": 1803
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 103,
+     "mass": "102.905494081",
+     "abundance": "100"
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 46,
+   "symbol": "Pd",
+   "name": "Palladium",
+   "period": 5,
+   "group": 10,
+   "block": "d",
+   "column": 10,
+   "row": 5,
+   "category": "transition_metal",
+   "atomicWeight": {
+    "kind": "value",
+    "value": "106.42",
+    "uncertainty": "0.01",
+    "abridged": "106.42",
+    "abridgedUncertainty": "0.01"
+   },
+   "electronConfiguration": "[Kr] 4d10",
+   "shells": [
+    2,
+    8,
+    18,
+    18
+   ],
+   "oxidationStates": [
+    0,
+    2,
+    4
+   ],
+   "electronegativityPauling": "2.2",
+   "ionizationEnergyKjMol": "804.3827",
+   "atomicRadiusPm": "137",
+   "standardState": "solid",
+   "meltingPointK": "1828.05",
+   "boilingPointK": "3236",
+   "density": {
+    "value": "11.99",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "year": 1803
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 102,
+     "mass": "101.905632292",
+     "abundance": "1.02"
+    },
+    {
+     "a": 104,
+     "mass": "103.904030393",
+     "abundance": "11.14"
+    },
+    {
+     "a": 105,
+     "mass": "104.905079479",
+     "abundance": "22.33"
+    },
+    {
+     "a": 106,
+     "mass": "105.903480287",
+     "abundance": "27.33"
+    },
+    {
+     "a": 108,
+     "mass": "107.903891806",
+     "abundance": "26.46"
+    },
+    {
+     "a": 110,
+     "mass": "109.905172878",
+     "abundance": "11.72"
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 47,
+   "symbol": "Ag",
+   "name": "Silver",
+   "period": 5,
+   "group": 11,
+   "block": "d",
+   "column": 11,
+   "row": 5,
+   "category": "transition_metal",
+   "atomicWeight": {
+    "kind": "value",
+    "value": "107.8682",
+    "uncertainty": "0.0002",
+    "abridged": "107.87",
+    "abridgedUncertainty": "0.01"
+   },
+   "electronConfiguration": "[Kr] 4d10 5s1",
+   "shells": [
+    2,
+    8,
+    18,
+    18,
+    1
+   ],
+   "oxidationStates": [
+    1,
+    2,
+    3
+   ],
+   "electronegativityPauling": "1.93",
+   "ionizationEnergyKjMol": "730.9955",
+   "atomicRadiusPm": "144",
+   "standardState": "solid",
+   "meltingPointK": "1234.93",
+   "boilingPointK": "2435",
+   "density": {
+    "value": "10.49",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "ancient": true
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 107,
+     "mass": "106.905091509",
+     "abundance": "51.839"
+    },
+    {
+     "a": 109,
+     "mass": "108.904755778",
+     "abundance": "48.161"
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 48,
+   "symbol": "Cd",
+   "name": "Cadmium",
+   "period": 5,
+   "group": 12,
+   "block": "d",
+   "column": 12,
+   "row": 5,
+   "category": "transition_metal",
+   "atomicWeight": {
+    "kind": "value",
+    "value": "112.414",
+    "uncertainty": "0.004",
+    "abridged": "112.41",
+    "abridgedUncertainty": "0.01"
+   },
+   "electronConfiguration": "[Kr] 4d10 5s2",
+   "shells": [
+    2,
+    8,
+    18,
+    18,
+    2
+   ],
+   "oxidationStates": [
+    2
+   ],
+   "electronegativityPauling": "1.69",
+   "ionizationEnergyKjMol": "867.772",
+   "atomicRadiusPm": "151",
+   "standardState": "solid",
+   "meltingPointK": "594.22",
+   "boilingPointK": "1040",
+   "density": {
+    "value": "8.65",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "year": 1817
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 106,
+     "mass": "105.906459791",
+     "abundance": "1.245"
+    },
+    {
+     "a": 108,
+     "mass": "107.904183588",
+     "abundance": "0.888"
+    },
+    {
+     "a": 110,
+     "mass": "109.90300747",
+     "abundance": "12.47"
+    },
+    {
+     "a": 111,
+     "mass": "110.904183776",
+     "abundance": "12.795"
+    },
+    {
+     "a": 112,
+     "mass": "111.902763896",
+     "abundance": "24.109"
+    },
+    {
+     "a": 113,
+     "mass": "112.904408105",
+     "abundance": "12.227",
+     "halfLife": {
+      "value": "8.04",
+      "unit": "Py"
+     }
+    },
+    {
+     "a": 114,
+     "mass": "113.903364998",
+     "abundance": "28.754"
+    },
+    {
+     "a": 116,
+     "mass": "115.90476323",
+     "abundance": "7.512",
+     "halfLife": {
+      "value": "26.9",
+      "unit": "Ey"
+     }
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 49,
+   "symbol": "In",
+   "name": "Indium",
+   "period": 5,
+   "group": 13,
+   "block": "p",
+   "column": 13,
+   "row": 5,
+   "category": "post_transition_metal",
+   "atomicWeight": {
+    "kind": "value",
+    "value": "114.818",
+    "uncertainty": "0.001",
+    "abridged": "114.82",
+    "abridgedUncertainty": "0.01"
+   },
+   "electronConfiguration": "[Kr] 4d10 5s2 5p1",
+   "shells": [
+    2,
+    8,
+    18,
+    18,
+    3
+   ],
+   "oxidationStates": [
+    1,
+    3
+   ],
+   "electronegativityPauling": "1.78",
+   "ionizationEnergyKjMol": "558.29844",
+   "atomicRadiusPm": "167",
+   "standardState": "solid",
+   "meltingPointK": "429.7485",
+   "boilingPointK": "2345",
+   "density": {
+    "value": "7.31",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "year": 1863
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 113,
+     "mass": "112.904060451",
+     "abundance": "4.281"
+    },
+    {
+     "a": 115,
+     "mass": "114.903878772",
+     "abundance": "95.719",
+     "halfLife": {
+      "value": "441",
+      "unit": "Ty"
+     }
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 50,
+   "symbol": "Sn",
+   "name": "Tin",
+   "period": 5,
+   "group": 14,
+   "block": "p",
+   "column": 14,
+   "row": 5,
+   "category": "post_transition_metal",
+   "atomicWeight": {
+    "kind": "value",
+    "value": "118.710",
+    "uncertainty": "0.007",
+    "abridged": "118.71",
+    "abridgedUncertainty": "0.01"
+   },
+   "electronConfiguration": "[Kr] 4d10 5s2 5p2",
+   "shells": [
+    2,
+    8,
+    18,
+    18,
+    4
+   ],
+   "oxidationStates": [
+    -4,
+    2,
+    4
+   ],
+   "electronegativityPauling": "1.96",
+   "ionizationEnergyKjMol": "708.5804",
+   "atomicRadiusPm": "140",
+   "standardState": "solid",
+   "meltingPointK": "505.08",
+   "boilingPointK": "2875",
+   "density": {
+    "value": "7.265",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "ancient": true
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 112,
+     "mass": "111.904824894",
+     "abundance": "0.97"
+    },
+    {
+     "a": 114,
+     "mass": "113.90278013",
+     "abundance": "0.66"
+    },
+    {
+     "a": 115,
+     "mass": "114.903344695",
+     "abundance": "0.34"
+    },
+    {
+     "a": 116,
+     "mass": "115.901742825",
+     "abundance": "14.54"
+    },
+    {
+     "a": 117,
+     "mass": "116.902954036",
+     "abundance": "7.68"
+    },
+    {
+     "a": 118,
+     "mass": "117.90160663",
+     "abundance": "24.22"
+    },
+    {
+     "a": 119,
+     "mass": "118.903311266",
+     "abundance": "8.59"
+    },
+    {
+     "a": 120,
+     "mass": "119.902202557",
+     "abundance": "32.58"
+    },
+    {
+     "a": 122,
+     "mass": "121.903445494",
+     "abundance": "4.63"
+    },
+    {
+     "a": 124,
+     "mass": "123.905279619",
+     "abundance": "5.79"
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 51,
+   "symbol": "Sb",
+   "name": "Antimony",
+   "period": 5,
+   "group": 15,
+   "block": "p",
+   "column": 15,
+   "row": 5,
+   "category": "metalloid",
+   "atomicWeight": {
+    "kind": "value",
+    "value": "121.760",
+    "uncertainty": "0.001",
+    "abridged": "121.76",
+    "abridgedUncertainty": "0.01"
+   },
+   "electronConfiguration": "[Kr] 4d10 5s2 5p3",
+   "shells": [
+    2,
+    8,
+    18,
+    18,
+    5
+   ],
+   "oxidationStates": [
+    -3,
+    3,
+    5
+   ],
+   "electronegativityPauling": "2.05",
+   "ionizationEnergyKjMol": "830.5833",
+   "atomicRadiusPm": "140",
+   "standardState": "solid",
+   "meltingPointK": "903.78",
+   "boilingPointK": "1908",
+   "density": {
+    "value": "6.697",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "ancient": true
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 121,
+     "mass": "120.903811353",
+     "abundance": "57.21"
+    },
+    {
+     "a": 123,
+     "mass": "122.904215292",
+     "abundance": "42.79"
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 52,
+   "symbol": "Te",
+   "name": "Tellurium",
+   "period": 5,
+   "group": 16,
+   "block": "p",
+   "column": 16,
+   "row": 5,
+   "category": "metalloid",
+   "atomicWeight": {
+    "kind": "value",
+    "value": "127.60",
+    "uncertainty": "0.03",
+    "abridged": "127.60",
+    "abridgedUncertainty": "0.03"
+   },
+   "electronConfiguration": "[Kr] 4d10 5s2 5p4",
+   "shells": [
+    2,
+    8,
+    18,
+    18,
+    6
+   ],
+   "oxidationStates": [
+    -2,
+    -1,
+    1,
+    2,
+    4,
+    6
+   ],
+   "electronegativityPauling": "2.1",
+   "ionizationEnergyKjMol": "869.3143",
+   "atomicRadiusPm": "140",
+   "standardState": "solid",
+   "meltingPointK": "722.66",
+   "boilingPointK": "1261",
+   "density": {
+    "value": "6.24",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "year": 1782
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 120,
+     "mass": "119.904065779",
+     "abundance": "0.09"
+    },
+    {
+     "a": 122,
+     "mass": "121.903044708",
+     "abundance": "2.55"
+    },
+    {
+     "a": 123,
+     "mass": "122.904271022",
+     "abundance": "0.89"
+    },
+    {
+     "a": 124,
+     "mass": "123.902818341",
+     "abundance": "4.74"
+    },
+    {
+     "a": 125,
+     "mass": "124.904431178",
+     "abundance": "7.07"
+    },
+    {
+     "a": 126,
+     "mass": "125.903312144",
+     "abundance": "18.84"
+    },
+    {
+     "a": 128,
+     "mass": "127.904461237",
+     "abundance": "31.74",
+     "halfLife": {
+      "value": "2.25",
+      "unit": "Yy"
+     }
+    },
+    {
+     "a": 130,
+     "mass": "129.906222745",
+     "abundance": "34.08",
+     "halfLife": {
+      "value": "791",
+      "unit": "Ey"
+     }
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 53,
+   "symbol": "I",
+   "name": "Iodine",
+   "period": 5,
+   "group": 17,
+   "block": "p",
+   "column": 17,
+   "row": 5,
+   "category": "reactive_nonmetal",
+   "atomicWeight": {
+    "kind": "value",
+    "value": "126.90447",
+    "uncertainty": "0.00003",
+    "abridged": "126.90",
+    "abridgedUncertainty": "0.01"
+   },
+   "electronConfiguration": "[Kr] 4d10 5s2 5p5",
+   "shells": [
+    2,
+    8,
+    18,
+    18,
+    7
+   ],
+   "oxidationStates": [
+    -1,
+    1,
+    3,
+    5,
+    7
+   ],
+   "electronegativityPauling": "2.66",
+   "ionizationEnergyKjMol": "1008.393",
+   "atomicRadiusPm": "140",
+   "standardState": "solid",
+   "meltingPointK": "386.85",
+   "boilingPointK": "457.4",
+   "density": {
+    "value": "4.94",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "year": 1811
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 127,
+     "mass": "126.904472592",
+     "abundance": "100"
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 54,
+   "symbol": "Xe",
+   "name": "Xenon",
+   "period": 5,
+   "group": 18,
+   "block": "p",
+   "column": 18,
+   "row": 5,
+   "category": "noble_gas",
+   "atomicWeight": {
+    "kind": "value",
+    "value": "131.293",
+    "uncertainty": "0.006",
+    "abridged": "131.29",
+    "abridgedUncertainty": "0.01"
+   },
+   "electronConfiguration": "[Kr] 4d10 5s2 5p6",
+   "shells": [
+    2,
+    8,
+    18,
+    18,
+    8
+   ],
+   "oxidationStates": [
+    2,
+    4,
+    6,
+    8
+   ],
+   "electronegativityPauling": "2.6",
+   "ionizationEnergyKjMol": "1170.35199",
+   "standardState": "gas",
+   "meltingPointK": "161.4",
+   "boilingPointK": "165.051",
+   "density": {
+    "value": "5.8982",
+    "unit": "g/L",
+    "phase": "gas"
+   },
+   "discovery": {
+    "year": 1898
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 124,
+     "mass": "123.905885174",
+     "abundance": "0.095"
+    },
+    {
+     "a": 126,
+     "mass": "125.904297422",
+     "abundance": "0.089"
+    },
+    {
+     "a": 128,
+     "mass": "127.90353075341",
+     "abundance": "1.91"
+    },
+    {
+     "a": 129,
+     "mass": "128.90478085742",
+     "abundance": "26.401"
+    },
+    {
+     "a": 130,
+     "mass": "129.903509346",
+     "abundance": "4.071"
+    },
+    {
+     "a": 131,
+     "mass": "130.90508412808",
+     "abundance": "21.232"
+    },
+    {
+     "a": 132,
+     "mass": "131.90415508346",
+     "abundance": "26.909"
+    },
+    {
+     "a": 134,
+     "mass": "133.90539303",
+     "abundance": "10.436"
+    },
+    {
+     "a": 136,
+     "mass": "135.907214474",
+     "abundance": "8.857",
+     "halfLife": {
+      "value": "2.18",
+      "unit": "Zy"
+     }
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 55,
+   "symbol": "Cs",
+   "name": "Caesium",
+   "period": 6,
+   "group": 1,
+   "block": "s",
+   "column": 1,
+   "row": 6,
+   "category": "alkali_metal",
+   "atomicWeight": {
+    "kind": "value",
+    "value": "132.90545196",
+    "uncertainty": "0.00000006",
+    "abridged": "132.91",
+    "abridgedUncertainty": "0.01"
+   },
+   "electronConfiguration": "[Xe] 6s1",
+   "shells": [
+    2,
+    8,
+    18,
+    18,
+    8,
+    1
+   ],
+   "oxidationStates": [
+    1
+   ],
+   "electronegativityPauling": "0.79",
+   "ionizationEnergyKjMol": "375.704787368",
+   "atomicRadiusPm": "265",
+   "standardState": "solid",
+   "meltingPointK": "301.7",
+   "boilingPointK": "944",
+   "density": {
+    "value": "1.9",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "year": 1860
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 133,
+     "mass": "132.905451958",
+     "abundance": "100"
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 56,
+   "symbol": "Ba",
+   "name": "Barium",
+   "period": 6,
+   "group": 2,
+   "block": "s",
+   "column": 2,
+   "row": 6,
+   "category": "alkaline_earth_metal",
+   "atomicWeight": {
+    "kind": "value",
+    "value": "137.327",
+    "uncertainty": "0.007",
+    "abridged": "137.33",
+    "abridgedUncertainty": "0.01"
+   },
+   "electronConfiguration": "[Xe] 6s2",
+   "shells": [
+    2,
+    8,
+    18,
+    18,
+    8,
+    2
+   ],
+   "oxidationStates": [
+    2
+   ],
+   "electronegativityPauling": "0.89",
+   "ionizationEnergyKjMol": "502.84919",
+   "atomicRadiusPm": "222",
+   "standardState": "solid",
+   "meltingPointK": "1000",
+   "boilingPointK": "2118",
+   "density": {
+    "value": "3.62",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "year": 1808
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 130,
+     "mass": "129.906326002",
+     "abundance": "0.11"
+    },
+    {
+     "a": 132,
+     "mass": "131.905061231",
+     "abundance": "0.1"
+    },
+    {
+     "a": 134,
+     "mass": "133.904508249",
+     "abundance": "2.42"
+    },
+    {
+     "a": 135,
+     "mass": "134.905688447",
+     "abundance": "6.59"
+    },
+    {
+     "a": 136,
+     "mass": "135.9045758",
+     "abundance": "7.85"
+    },
+    {
+     "a": 137,
+     "mass": "136.905827207",
+     "abundance": "11.23"
+    },
+    {
+     "a": 138,
+     "mass": "137.905247059",
+     "abundance": "71.7"
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 57,
+   "symbol": "La",
+   "name": "Lanthanum",
+   "period": 6,
+   "block": "f",
+   "column": 3,
+   "row": 9,
+   "category": "lanthanide",
+   "atomicWeight": {
+    "kind": "value",
+    "value": "138.90547",
+    "uncertainty": "0.00007",
+    "abridged": "138.91",
+    "abridgedUncertainty": "0.01"
+   },
+   "electronConfiguration": "[Xe] 5d1 6s2",
+   "shells": [
+    2,
+    8,
+    18,
+    18,
+    9,
+    2
+   ],
+   "oxidationStates": [
+    3
+   ],
+   "electronegativityPauling": "1.1",
+   "ionizationEnergyKjMol": "538.09",
+   "atomicRadiusPm": "187",
+   "standardState": "solid",
+   "meltingPointK": "1193",
+   "boilingPointK": "3737",
+   "density": {
+    "value": "6.17",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "year": 1839
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 138,
+     "mass": "137.907124041",
+     "abundance": "0.08881",
+     "halfLife": {
+      "value": "103",
+      "unit": "Gy"
+     }
+    },
+    {
+     "a": 139,
+     "mass": "138.906362927",
+     "abundance": "99.91119"
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 58,
+   "symbol": "Ce",
+   "name": "Cerium",
+   "period": 6,
+   "block": "f",
+   "column": 4,
+   "row": 9,
+   "category": "lanthanide",
+   "atomicWeight": {
+    "kind": "value",
+    "value": "140.116",
+    "uncertainty": "0.001",
+    "abridged": "140.12",
+    "abridgedUncertainty": "0.01"
+   },
+   "electronConfiguration": "[Xe] 4f1 5d1 6s2",
+   "shells": [
+    2,
+    8,
+    18,
+    19,
+    9,
+    2
+   ],
+   "oxidationStates": [
+    3,
+    4
+   ],
+   "electronegativityPauling": "1.12",
+   "ionizationEnergyKjMol": "534.39",
+   "atomicRadiusPm": "182",
+   "standardState": "solid",
+   "meltingPointK": "1068",
+   "boilingPointK": "3716",
+   "density": {
+    "value": "6.773",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "year": 1803
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 136,
+     "mass": "135.907129256",
+     "abundance": "0.186"
+    },
+    {
+     "a": 138,
+     "mass": "137.90599418",
+     "abundance": "0.251"
+    },
+    {
+     "a": 140,
+     "mass": "139.905448433",
+     "abundance": "88.449"
+    },
+    {
+     "a": 142,
+     "mass": "141.909250208",
+     "abundance": "11.114"
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 59,
+   "symbol": "Pr",
+   "name": "Praseodymium",
+   "period": 6,
+   "block": "f",
+   "column": 5,
+   "row": 9,
+   "category": "lanthanide",
+   "atomicWeight": {
+    "kind": "value",
+    "value": "140.90766",
+    "uncertainty": "0.00001",
+    "abridged": "140.91",
+    "abridgedUncertainty": "0.01"
+   },
+   "electronConfiguration": "[Xe] 4f3 6s2",
+   "shells": [
+    2,
+    8,
+    18,
+    21,
+    8,
+    2
+   ],
+   "oxidationStates": [
+    2,
+    3,
+    4
+   ],
+   "electronegativityPauling": "1.13",
+   "ionizationEnergyKjMol": "527.79",
+   "atomicRadiusPm": "182",
+   "standardState": "solid",
+   "meltingPointK": "1208",
+   "boilingPointK": "3403",
+   "density": {
+    "value": "6.773",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "year": 1885
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 141,
+     "mass": "140.907659604",
+     "abundance": "100"
+    }
+   ],
+   "predicted": [
+    "ionizationEnergyKjMol"
+   ]
+  },
+  {
+   "z": 60,
+   "symbol": "Nd",
+   "name": "Neodymium",
+   "period": 6,
+   "block": "f",
+   "column": 6,
+   "row": 9,
+   "category": "lanthanide",
+   "atomicWeight": {
+    "kind": "value",
+    "value": "144.242",
+    "uncertainty": "0.003",
+    "abridged": "144.24",
+    "abridgedUncertainty": "0.01"
+   },
+   "electronConfiguration": "[Xe] 4f4 6s2",
+   "shells": [
+    2,
+    8,
+    18,
+    22,
+    8,
+    2
+   ],
+   "oxidationStates": [
+    2,
+    3,
+    4
+   ],
+   "electronegativityPauling": "1.14",
+   "ionizationEnergyKjMol": "533.1",
+   "atomicRadiusPm": "181",
+   "standardState": "solid",
+   "meltingPointK": "1297",
+   "boilingPointK": "3347",
+   "density": {
+    "value": "7.003",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "year": 1885
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 142,
+     "mass": "141.907728824",
+     "abundance": "27.153"
+    },
+    {
+     "a": 143,
+     "mass": "142.909819815",
+     "abundance": "12.173"
+    },
+    {
+     "a": 144,
+     "mass": "143.910092798",
+     "abundance": "23.798",
+     "halfLife": {
+      "value": "2.29",
+      "unit": "Py"
+     }
+    },
+    {
+     "a": 145,
+     "mass": "144.912579151",
+     "abundance": "8.293"
+    },
+    {
+     "a": 146,
+     "mass": "145.913122459",
+     "abundance": "17.189"
+    },
+    {
+     "a": 148,
+     "mass": "147.916899027",
+     "abundance": "5.756"
+    },
+    {
+     "a": 150,
+     "mass": "149.920901322",
+     "abundance": "5.638",
+     "halfLife": {
+      "value": "9.3",
+      "unit": "Ey"
+     }
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 61,
+   "symbol": "Pm",
+   "name": "Promethium",
+   "period": 6,
+   "block": "f",
+   "column": 7,
+   "row": 9,
+   "category": "lanthanide",
+   "atomicWeight": {
+    "kind": "massNumber",
+    "massNumber": 145
+   },
+   "electronConfiguration": "[Xe] 4f5 6s2",
+   "shells": [
+    2,
+    8,
+    18,
+    23,
+    8,
+    2
+   ],
+   "oxidationStates": [
+    3
+   ],
+   "ionizationEnergyKjMol": "538.569",
+   "atomicRadiusPm": "183",
+   "standardState": "solid",
+   "meltingPointK": "1315",
+   "boilingPointK": "3273",
+   "density": {
+    "value": "7.2",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "year": 1945
+   },
+   "occurrence": "from_decay",
+   "radioactive": true,
+   "isotopes": [
+    {
+     "a": 145,
+     "mass": "144.912755748",
+     "halfLife": {
+      "value": "17.7",
+      "unit": "y"
+     }
+    },
+    {
+     "a": 146,
+     "mass": "145.91470224",
+     "halfLife": {
+      "value": "5.53",
+      "unit": "y"
+     }
+    },
+    {
+     "a": 147,
+     "mass": "146.915144944",
+     "halfLife": {
+      "value": "2.6234",
+      "unit": "y"
+     }
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 62,
+   "symbol": "Sm",
+   "name": "Samarium",
+   "period": 6,
+   "block": "f",
+   "column": 8,
+   "row": 9,
+   "category": "lanthanide",
+   "atomicWeight": {
+    "kind": "value",
+    "value": "150.36",
+    "uncertainty": "0.02",
+    "abridged": "150.36",
+    "abridgedUncertainty": "0.02"
+   },
+   "electronConfiguration": "[Xe] 4f6 6s2",
+   "shells": [
+    2,
+    8,
+    18,
+    24,
+    8,
+    2
+   ],
+   "oxidationStates": [
+    2,
+    3
+   ],
+   "electronegativityPauling": "1.17",
+   "ionizationEnergyKjMol": "544.535",
+   "atomicRadiusPm": "180",
+   "standardState": "solid",
+   "meltingPointK": "1345",
+   "boilingPointK": "2173",
+   "density": {
+    "value": "7.536",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "year": 1879
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 144,
+     "mass": "143.912006285",
+     "abundance": "3.08"
+    },
+    {
+     "a": 147,
+     "mass": "146.914904401",
+     "abundance": "15",
+     "halfLife": {
+      "value": "106.6",
+      "unit": "Gy"
+     }
+    },
+    {
+     "a": 148,
+     "mass": "147.914829233",
+     "abundance": "11.25",
+     "halfLife": {
+      "value": "6.3",
+      "unit": "Py"
+     }
+    },
+    {
+     "a": 149,
+     "mass": "148.917191211",
+     "abundance": "13.82"
+    },
+    {
+     "a": 150,
+     "mass": "149.917281993",
+     "abundance": "7.37"
+    },
+    {
+     "a": 152,
+     "mass": "151.919738646",
+     "abundance": "26.74"
+    },
+    {
+     "a": 154,
+     "mass": "153.922215756",
+     "abundance": "22.74"
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 63,
+   "symbol": "Eu",
+   "name": "Europium",
+   "period": 6,
+   "block": "f",
+   "column": 9,
+   "row": 9,
+   "category": "lanthanide",
+   "atomicWeight": {
+    "kind": "value",
+    "value": "151.964",
+    "uncertainty": "0.001",
+    "abridged": "151.96",
+    "abridgedUncertainty": "0.01"
+   },
+   "electronConfiguration": "[Xe] 4f7 6s2",
+   "shells": [
+    2,
+    8,
+    18,
+    25,
+    8,
+    2
+   ],
+   "oxidationStates": [
+    2,
+    3
+   ],
+   "ionizationEnergyKjMol": "547.1090",
+   "atomicRadiusPm": "180",
+   "standardState": "solid",
+   "meltingPointK": "1099",
+   "boilingPointK": "1802",
+   "density": {
+    "value": "5.245",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "year": 1901
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 151,
+     "mass": "150.919856606",
+     "abundance": "47.81",
+     "halfLife": {
+      "value": "4.6",
+      "unit": "Ey"
+     }
+    },
+    {
+     "a": 153,
+     "mass": "152.921236789",
+     "abundance": "52.19"
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 64,
+   "symbol": "Gd",
+   "name": "Gadolinium",
+   "period": 6,
+   "block": "f",
+   "column": 10,
+   "row": 9,
+   "category": "lanthanide",
+   "atomicWeight": {
+    "kind": "value",
+    "value": "157.249",
+    "uncertainty": "0.002",
+    "abridged": "157.25",
+    "abridgedUncertainty": "0.01"
+   },
+   "electronConfiguration": "[Xe] 4f7 5d1 6s2",
+   "shells": [
+    2,
+    8,
+    18,
+    25,
+    9,
+    2
+   ],
+   "oxidationStates": [
+    2,
+    3
+   ],
+   "electronegativityPauling": "1.2",
+   "ionizationEnergyKjMol": "593.37",
+   "atomicRadiusPm": "180",
+   "standardState": "solid",
+   "meltingPointK": "1585",
+   "boilingPointK": "3273",
+   "density": {
+    "value": "7.886",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "year": 1880
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 152,
+     "mass": "151.919798414",
+     "abundance": "0.2",
+     "halfLife": {
+      "value": "108",
+      "unit": "Ty"
+     }
+    },
+    {
+     "a": 154,
+     "mass": "153.920872974",
+     "abundance": "2.18"
+    },
+    {
+     "a": 155,
+     "mass": "154.922629356",
+     "abundance": "14.8"
+    },
+    {
+     "a": 156,
+     "mass": "155.92213012",
+     "abundance": "20.47"
+    },
+    {
+     "a": 157,
+     "mass": "156.923967424",
+     "abundance": "15.65"
+    },
+    {
+     "a": 158,
+     "mass": "157.9241112",
+     "abundance": "24.84"
+    },
+    {
+     "a": 160,
+     "mass": "159.927061202",
+     "abundance": "21.86"
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 65,
+   "symbol": "Tb",
+   "name": "Terbium",
+   "period": 6,
+   "block": "f",
+   "column": 11,
+   "row": 9,
+   "category": "lanthanide",
+   "atomicWeight": {
+    "kind": "value",
+    "value": "158.925354",
+    "uncertainty": "0.000007",
+    "abridged": "158.93",
+    "abridgedUncertainty": "0.01"
+   },
+   "electronConfiguration": "[Xe] 4f9 6s2",
+   "shells": [
+    2,
+    8,
+    18,
+    27,
+    8,
+    2
+   ],
+   "oxidationStates": [
+    3,
+    4
+   ],
+   "ionizationEnergyKjMol": "565.77",
+   "atomicRadiusPm": "177",
+   "standardState": "solid",
+   "meltingPointK": "1629",
+   "boilingPointK": "3396",
+   "density": {
+    "value": "8.253",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "year": 1843
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 159,
+     "mass": "158.925353707",
+     "abundance": "100"
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 66,
+   "symbol": "Dy",
+   "name": "Dysprosium",
+   "period": 6,
+   "block": "f",
+   "column": 12,
+   "row": 9,
+   "category": "lanthanide",
+   "atomicWeight": {
+    "kind": "value",
+    "value": "162.500",
+    "uncertainty": "0.001",
+    "abridged": "162.50",
+    "abridgedUncertainty": "0.01"
+   },
+   "electronConfiguration": "[Xe] 4f10 6s2",
+   "shells": [
+    2,
+    8,
+    18,
+    28,
+    8,
+    2
+   ],
+   "oxidationStates": [
+    3
+   ],
+   "electronegativityPauling": "1.22",
+   "ionizationEnergyKjMol": "573.0323",
+   "atomicRadiusPm": "178",
+   "standardState": "solid",
+   "meltingPointK": "1680",
+   "boilingPointK": "2840",
+   "density": {
+    "value": "8.559",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "year": 1886
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 156,
+     "mass": "155.924283593",
+     "abundance": "0.056"
+    },
+    {
+     "a": 158,
+     "mass": "157.924414817",
+     "abundance": "0.095"
+    },
+    {
+     "a": 160,
+     "mass": "159.925203578",
+     "abundance": "2.329"
+    },
+    {
+     "a": 161,
+     "mass": "160.926939425",
+     "abundance": "18.889"
+    },
+    {
+     "a": 162,
+     "mass": "161.926804507",
+     "abundance": "25.475"
+    },
+    {
+     "a": 163,
+     "mass": "162.928737221",
+     "abundance": "24.896"
+    },
+    {
+     "a": 164,
+     "mass": "163.929180819",
+     "abundance": "28.26"
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 67,
+   "symbol": "Ho",
+   "name": "Holmium",
+   "period": 6,
+   "block": "f",
+   "column": 13,
+   "row": 9,
+   "category": "lanthanide",
+   "atomicWeight": {
+    "kind": "value",
+    "value": "164.930329",
+    "uncertainty": "0.000005",
+    "abridged": "164.93",
+    "abridgedUncertainty": "0.01"
+   },
+   "electronConfiguration": "[Xe] 4f11 6s2",
+   "shells": [
+    2,
+    8,
+    18,
+    29,
+    8,
+    2
+   ],
+   "oxidationStates": [
+    3
+   ],
+   "electronegativityPauling": "1.23",
+   "ionizationEnergyKjMol": "580.99",
+   "atomicRadiusPm": "176",
+   "standardState": "solid",
+   "meltingPointK": "1734",
+   "boilingPointK": "2873",
+   "density": {
+    "value": "8.78",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "year": 1878
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 165,
+     "mass": "164.930329116",
+     "abundance": "100"
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 68,
+   "symbol": "Er",
+   "name": "Erbium",
+   "period": 6,
+   "block": "f",
+   "column": 14,
+   "row": 9,
+   "category": "lanthanide",
+   "atomicWeight": {
+    "kind": "value",
+    "value": "167.259",
+    "uncertainty": "0.003",
+    "abridged": "167.26",
+    "abridgedUncertainty": "0.01"
+   },
+   "electronConfiguration": "[Xe] 4f12 6s2",
+   "shells": [
+    2,
+    8,
+    18,
+    30,
+    8,
+    2
+   ],
+   "oxidationStates": [
+    3
+   ],
+   "electronegativityPauling": "1.24",
+   "ionizationEnergyKjMol": "589.30",
+   "atomicRadiusPm": "176",
+   "standardState": "solid",
+   "meltingPointK": "1802",
+   "boilingPointK": "3141",
+   "density": {
+    "value": "9.045",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "year": 1843
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 162,
+     "mass": "161.928787299",
+     "abundance": "0.139"
+    },
+    {
+     "a": 164,
+     "mass": "163.929207739",
+     "abundance": "1.601"
+    },
+    {
+     "a": 166,
+     "mass": "165.930301067",
+     "abundance": "33.503"
+    },
+    {
+     "a": 167,
+     "mass": "166.932056192",
+     "abundance": "22.869"
+    },
+    {
+     "a": 168,
+     "mass": "167.932378282",
+     "abundance": "26.978"
+    },
+    {
+     "a": 170,
+     "mass": "169.935471933",
+     "abundance": "14.91"
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 69,
+   "symbol": "Tm",
+   "name": "Thulium",
+   "period": 6,
+   "block": "f",
+   "column": 15,
+   "row": 9,
+   "category": "lanthanide",
+   "atomicWeight": {
+    "kind": "value",
+    "value": "168.934219",
+    "uncertainty": "0.000005",
+    "abridged": "168.93",
+    "abridgedUncertainty": "0.01"
+   },
+   "electronConfiguration": "[Xe] 4f13 6s2",
+   "shells": [
+    2,
+    8,
+    18,
+    31,
+    8,
+    2
+   ],
+   "oxidationStates": [
+    2,
+    3,
+    4
+   ],
+   "electronegativityPauling": "1.25",
+   "ionizationEnergyKjMol": "596.7041",
+   "atomicRadiusPm": "176",
+   "standardState": "solid",
+   "meltingPointK": "1818",
+   "boilingPointK": "2223",
+   "density": {
+    "value": "9.318",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "year": 1879
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 169,
+     "mass": "168.934218956",
+     "abundance": "100"
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 70,
+   "symbol": "Yb",
+   "name": "Ytterbium",
+   "period": 6,
+   "block": "f",
+   "column": 16,
+   "row": 9,
+   "category": "lanthanide",
+   "atomicWeight": {
+    "kind": "value",
+    "value": "173.045",
+    "uncertainty": "0.010",
+    "abridged": "173.05",
+    "abridgedUncertainty": "0.02"
+   },
+   "electronConfiguration": "[Xe] 4f14 6s2",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    8,
+    2
+   ],
+   "oxidationStates": [
+    2,
+    3
+   ],
+   "ionizationEnergyKjMol": "603.435",
+   "atomicRadiusPm": "176",
+   "standardState": "solid",
+   "meltingPointK": "1097",
+   "boilingPointK": "1469",
+   "density": {
+    "value": "6.973",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "year": 1878
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 168,
+     "mass": "167.933891297",
+     "abundance": "0.123"
+    },
+    {
+     "a": 170,
+     "mass": "169.934767242",
+     "abundance": "2.982"
+    },
+    {
+     "a": 171,
+     "mass": "170.936331515",
+     "abundance": "14.086"
+    },
+    {
+     "a": 172,
+     "mass": "171.936386654",
+     "abundance": "21.686"
+    },
+    {
+     "a": 173,
+     "mass": "172.938216211",
+     "abundance": "16.103"
+    },
+    {
+     "a": 174,
+     "mass": "173.938867545",
+     "abundance": "32.025"
+    },
+    {
+     "a": 176,
+     "mass": "175.942574706",
+     "abundance": "12.995"
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 71,
+   "symbol": "Lu",
+   "name": "Lutetium",
+   "period": 6,
+   "block": "f",
+   "column": 17,
+   "row": 9,
+   "category": "lanthanide",
+   "atomicWeight": {
+    "kind": "value",
+    "value": "174.96669",
+    "uncertainty": "0.00005",
+    "abridged": "174.97",
+    "abridgedUncertainty": "0.01"
+   },
+   "electronConfiguration": "[Xe] 4f14 5d1 6s2",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    9,
+    2
+   ],
+   "oxidationStates": [
+    3
+   ],
+   "electronegativityPauling": "1.27",
+   "ionizationEnergyKjMol": "523.5170",
+   "atomicRadiusPm": "174",
+   "standardState": "solid",
+   "meltingPointK": "1925",
+   "boilingPointK": "3675",
+   "density": {
+    "value": "9.84",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "year": 1907
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 175,
+     "mass": "174.940777211",
+     "abundance": "97.401"
+    },
+    {
+     "a": 176,
+     "mass": "175.942691711",
+     "abundance": "2.599",
+     "halfLife": {
+      "value": "37.01",
+      "unit": "Gy"
+     }
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 72,
+   "symbol": "Hf",
+   "name": "Hafnium",
+   "period": 6,
+   "group": 4,
+   "block": "d",
+   "column": 4,
+   "row": 6,
+   "category": "transition_metal",
+   "atomicWeight": {
+    "kind": "value",
+    "value": "178.486",
+    "uncertainty": "0.006",
+    "abridged": "178.49",
+    "abridgedUncertainty": "0.01"
+   },
+   "electronConfiguration": "[Xe] 4f14 5d2 6s2",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    10,
+    2
+   ],
+   "oxidationStates": [
+    2,
+    4
+   ],
+   "electronegativityPauling": "1.3",
+   "ionizationEnergyKjMol": "658.519",
+   "atomicRadiusPm": "159",
+   "standardState": "solid",
+   "meltingPointK": "2506",
+   "boilingPointK": "4876",
+   "density": {
+    "value": "13.28",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "year": 1923
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 174,
+     "mass": "173.940048377",
+     "abundance": "0.16",
+     "halfLife": {
+      "value": "2.0",
+      "unit": "Py"
+     }
+    },
+    {
+     "a": 176,
+     "mass": "175.941409797",
+     "abundance": "5.26"
+    },
+    {
+     "a": 177,
+     "mass": "176.943230187",
+     "abundance": "18.6"
+    },
+    {
+     "a": 178,
+     "mass": "177.943708322",
+     "abundance": "27.28"
+    },
+    {
+     "a": 179,
+     "mass": "178.945825705",
+     "abundance": "13.62"
+    },
+    {
+     "a": 180,
+     "mass": "179.946559537",
+     "abundance": "35.08"
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 73,
+   "symbol": "Ta",
+   "name": "Tantalum",
+   "period": 6,
+   "group": 5,
+   "block": "d",
+   "column": 5,
+   "row": 6,
+   "category": "transition_metal",
+   "atomicWeight": {
+    "kind": "value",
+    "value": "180.94788",
+    "uncertainty": "0.00002",
+    "abridged": "180.95",
+    "abridgedUncertainty": "0.01"
+   },
+   "electronConfiguration": "[Xe] 4f14 5d3 6s2",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    11,
+    2
+   ],
+   "oxidationStates": [
+    5
+   ],
+   "electronegativityPauling": "1.5",
+   "ionizationEnergyKjMol": "728.4229",
+   "atomicRadiusPm": "146",
+   "standardState": "solid",
+   "meltingPointK": "3290",
+   "boilingPointK": "5731",
+   "density": {
+    "value": "16.65",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "year": 1802
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 180,
+     "mass": "179.947467589",
+     "abundance": "0.01176"
+    },
+    {
+     "a": 181,
+     "mass": "180.947998528",
+     "abundance": "99.98824"
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 74,
+   "symbol": "W",
+   "name": "Tungsten",
+   "period": 6,
+   "group": 6,
+   "block": "d",
+   "column": 6,
+   "row": 6,
+   "category": "transition_metal",
+   "atomicWeight": {
+    "kind": "value",
+    "value": "183.84",
+    "uncertainty": "0.01",
+    "abridged": "183.84",
+    "abridgedUncertainty": "0.01"
+   },
+   "electronConfiguration": "[Xe] 4f14 5d4 6s2",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    12,
+    2
+   ],
+   "oxidationStates": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "electronegativityPauling": "2.36",
+   "ionizationEnergyKjMol": "758.764",
+   "atomicRadiusPm": "139",
+   "standardState": "solid",
+   "meltingPointK": "3695",
+   "boilingPointK": "6203",
+   "density": {
+    "value": "19.25",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "year": 1783
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 180,
+     "mass": "179.946713304",
+     "abundance": "0.12",
+     "halfLife": {
+      "value": "1.59",
+      "unit": "Ey"
+     }
+    },
+    {
+     "a": 182,
+     "mass": "181.948205636",
+     "abundance": "26.5"
+    },
+    {
+     "a": 183,
+     "mass": "182.950224416",
+     "abundance": "14.31"
+    },
+    {
+     "a": 184,
+     "mass": "183.95093318",
+     "abundance": "30.64"
+    },
+    {
+     "a": 186,
+     "mass": "185.95436514",
+     "abundance": "28.43"
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 75,
+   "symbol": "Re",
+   "name": "Rhenium",
+   "period": 6,
+   "group": 7,
+   "block": "d",
+   "column": 7,
+   "row": 6,
+   "category": "transition_metal",
+   "atomicWeight": {
+    "kind": "value",
+    "value": "186.207",
+    "uncertainty": "0.001",
+    "abridged": "186.21",
+    "abridgedUncertainty": "0.01"
+   },
+   "electronConfiguration": "[Xe] 4f14 5d5 6s2",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    13,
+    2
+   ],
+   "oxidationStates": [
+    -3,
+    -1,
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "electronegativityPauling": "1.9",
+   "ionizationEnergyKjMol": "755.820",
+   "atomicRadiusPm": "137",
+   "standardState": "solid",
+   "meltingPointK": "3459",
+   "boilingPointK": "5903",
+   "density": {
+    "value": "21",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "year": 1925
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 185,
+     "mass": "184.95295832",
+     "abundance": "37.4"
+    },
+    {
+     "a": 187,
+     "mass": "186.955752217",
+     "abundance": "62.6",
+     "halfLife": {
+      "value": "41.6",
+      "unit": "Gy"
+     }
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 76,
+   "symbol": "Os",
+   "name": "Osmium",
+   "period": 6,
+   "group": 8,
+   "block": "d",
+   "column": 8,
+   "row": 6,
+   "category": "transition_metal",
+   "atomicWeight": {
+    "kind": "value",
+    "value": "190.23",
+    "uncertainty": "0.03",
+    "abridged": "190.23",
+    "abridgedUncertainty": "0.03"
+   },
+   "electronConfiguration": "[Xe] 4f14 5d6 6s2",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    14,
+    2
+   ],
+   "oxidationStates": [
+    -2,
+    0,
+    2,
+    3,
+    4,
+    6,
+    8
+   ],
+   "electronegativityPauling": "2.2",
+   "ionizationEnergyKjMol": "814.165",
+   "atomicRadiusPm": "135",
+   "standardState": "solid",
+   "meltingPointK": "3306",
+   "boilingPointK": "5285",
+   "density": {
+    "value": "22.59",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "year": 1803
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 184,
+     "mass": "183.952492919",
+     "abundance": "0.02",
+     "halfLife": {
+      "value": "11.2",
+      "unit": "Ty"
+     }
+    },
+    {
+     "a": 186,
+     "mass": "185.953837569",
+     "abundance": "1.59",
+     "halfLife": {
+      "value": "2.0",
+      "unit": "Py"
+     }
+    },
+    {
+     "a": 187,
+     "mass": "186.955749569",
+     "abundance": "1.96"
+    },
+    {
+     "a": 188,
+     "mass": "187.955837292",
+     "abundance": "13.24"
+    },
+    {
+     "a": 189,
+     "mass": "188.958145949",
+     "abundance": "16.15"
+    },
+    {
+     "a": 190,
+     "mass": "189.958445442",
+     "abundance": "26.26"
+    },
+    {
+     "a": 192,
+     "mass": "191.961478765",
+     "abundance": "40.78"
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 77,
+   "symbol": "Ir",
+   "name": "Iridium",
+   "period": 6,
+   "group": 9,
+   "block": "d",
+   "column": 9,
+   "row": 6,
+   "category": "transition_metal",
+   "atomicWeight": {
+    "kind": "value",
+    "value": "192.217",
+    "uncertainty": "0.002",
+    "abridged": "192.22",
+    "abridgedUncertainty": "0.01"
+   },
+   "electronConfiguration": "[Xe] 4f14 5d7 6s2",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    15,
+    2
+   ],
+   "oxidationStates": [
+    -3,
+    -1,
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9
+   ],
+   "electronegativityPauling": "2.2",
+   "ionizationEnergyKjMol": "865.186",
+   "atomicRadiusPm": "136",
+   "standardState": "solid",
+   "meltingPointK": "2719",
+   "boilingPointK": "4403",
+   "density": {
+    "value": "22.56",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "year": 1803
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 191,
+     "mass": "190.960591455",
+     "abundance": "37.3"
+    },
+    {
+     "a": 193,
+     "mass": "192.962923753",
+     "abundance": "62.7"
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 78,
+   "symbol": "Pt",
+   "name": "Platinum",
+   "period": 6,
+   "group": 10,
+   "block": "d",
+   "column": 10,
+   "row": 6,
+   "category": "transition_metal",
+   "atomicWeight": {
+    "kind": "value",
+    "value": "195.084",
+    "uncertainty": "0.009",
+    "abridged": "195.08",
+    "abridgedUncertainty": "0.02"
+   },
+   "electronConfiguration": "[Xe] 4f14 5d9 6s1",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    17,
+    1
+   ],
+   "oxidationStates": [
+    -2,
+    0,
+    2,
+    4,
+    6
+   ],
+   "electronegativityPauling": "2.28",
+   "ionizationEnergyKjMol": "864.396",
+   "atomicRadiusPm": "139",
+   "standardState": "solid",
+   "meltingPointK": "2041.4",
+   "boilingPointK": "4098",
+   "density": {
+    "value": "21.45",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "year": 1557
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 190,
+     "mass": "189.959949823",
+     "abundance": "0.012",
+     "halfLife": {
+      "value": "483",
+      "unit": "Gy"
+     }
+    },
+    {
+     "a": 192,
+     "mass": "191.961042667",
+     "abundance": "0.782"
+    },
+    {
+     "a": 194,
+     "mass": "193.962683498",
+     "abundance": "32.864"
+    },
+    {
+     "a": 195,
+     "mass": "194.964794325",
+     "abundance": "33.775"
+    },
+    {
+     "a": 196,
+     "mass": "195.964954648",
+     "abundance": "25.211"
+    },
+    {
+     "a": 198,
+     "mass": "197.967896718",
+     "abundance": "7.356"
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 79,
+   "symbol": "Au",
+   "name": "Gold",
+   "period": 6,
+   "group": 11,
+   "block": "d",
+   "column": 11,
+   "row": 6,
+   "category": "transition_metal",
+   "atomicWeight": {
+    "kind": "value",
+    "value": "196.966570",
+    "uncertainty": "0.000004",
+    "abridged": "196.97",
+    "abridgedUncertainty": "0.01"
+   },
+   "electronConfiguration": "[Xe] 4f14 5d10 6s1",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    18,
+    1
+   ],
+   "oxidationStates": [
+    -1,
+    0,
+    1,
+    2,
+    3,
+    5
+   ],
+   "electronegativityPauling": "2.54",
+   "ionizationEnergyKjMol": "890.1306",
+   "atomicRadiusPm": "144",
+   "standardState": "solid",
+   "meltingPointK": "1337.33",
+   "boilingPointK": "3243",
+   "density": {
+    "value": "19.32",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "ancient": true
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 197,
+     "mass": "196.966570103",
+     "abundance": "100"
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 80,
+   "symbol": "Hg",
+   "name": "Mercury",
+   "period": 6,
+   "group": 12,
+   "block": "d",
+   "column": 12,
+   "row": 6,
+   "category": "transition_metal",
+   "atomicWeight": {
+    "kind": "value",
+    "value": "200.592",
+    "uncertainty": "0.003",
+    "abridged": "200.59",
+    "abridgedUncertainty": "0.01"
+   },
+   "electronConfiguration": "[Xe] 4f14 5d10 6s2",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    18,
+    2
+   ],
+   "oxidationStates": [
+    1,
+    2,
+    4
+   ],
+   "electronegativityPauling": "2",
+   "ionizationEnergyKjMol": "1007.0660",
+   "atomicRadiusPm": "151",
+   "standardState": "liquid",
+   "meltingPointK": "234.321",
+   "boilingPointK": "629.88",
+   "density": {
+    "value": "13.5459",
+    "unit": "g/cm3",
+    "phase": "liquid"
+   },
+   "discovery": {
+    "ancient": true
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 196,
+     "mass": "195.965833445",
+     "abundance": "0.15"
+    },
+    {
+     "a": 198,
+     "mass": "197.966769177",
+     "abundance": "10.04"
+    },
+    {
+     "a": 199,
+     "mass": "198.968280994",
+     "abundance": "16.94"
+    },
+    {
+     "a": 200,
+     "mass": "199.968326941",
+     "abundance": "23.14"
+    },
+    {
+     "a": 201,
+     "mass": "200.970303054",
+     "abundance": "13.17"
+    },
+    {
+     "a": 202,
+     "mass": "201.970643604",
+     "abundance": "29.74"
+    },
+    {
+     "a": 204,
+     "mass": "203.973494037",
+     "abundance": "6.82"
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 81,
+   "symbol": "Tl",
+   "name": "Thallium",
+   "period": 6,
+   "group": 13,
+   "block": "p",
+   "column": 13,
+   "row": 6,
+   "category": "post_transition_metal",
+   "atomicWeight": {
+    "kind": "interval",
+    "lower": "204.382",
+    "upper": "204.385",
+    "conventional": "204.38",
+    "abridged": "204.38",
+    "abridgedUncertainty": "0.01"
+   },
+   "electronConfiguration": "[Xe] 4f14 5d10 6s2 6p1",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    18,
+    3
+   ],
+   "oxidationStates": [
+    1,
+    3
+   ],
+   "electronegativityPauling": "1.62",
+   "ionizationEnergyKjMol": "589.36013",
+   "atomicRadiusPm": "170",
+   "standardState": "solid",
+   "meltingPointK": "577",
+   "boilingPointK": "1746",
+   "density": {
+    "value": "11.85",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "year": 1861
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 203,
+     "mass": "202.972344098",
+     "abundance": "29.515"
+    },
+    {
+     "a": 205,
+     "mass": "204.974427318",
+     "abundance": "70.485"
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 82,
+   "symbol": "Pb",
+   "name": "Lead",
+   "period": 6,
+   "group": 14,
+   "block": "p",
+   "column": 14,
+   "row": 6,
+   "category": "post_transition_metal",
+   "atomicWeight": {
+    "kind": "interval",
+    "lower": "206.14",
+    "upper": "207.94",
+    "conventional": "207.2",
+    "abridged": "207.2",
+    "abridgedUncertainty": "1.1"
+   },
+   "electronConfiguration": "[Xe] 4f14 5d10 6s2 6p2",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    18,
+    4
+   ],
+   "oxidationStates": [
+    2,
+    4
+   ],
+   "electronegativityPauling": "2.33",
+   "ionizationEnergyKjMol": "715.60082",
+   "atomicRadiusPm": "175",
+   "standardState": "solid",
+   "meltingPointK": "600.61",
+   "boilingPointK": "2022",
+   "density": {
+    "value": "11.342",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "ancient": true
+   },
+   "occurrence": "primordial",
+   "radioactive": false,
+   "isotopes": [
+    {
+     "a": 204,
+     "mass": "203.973043506",
+     "abundance": "1.4"
+    },
+    {
+     "a": 206,
+     "mass": "205.97446521",
+     "abundance": "24.1"
+    },
+    {
+     "a": 207,
+     "mass": "206.975896821",
+     "abundance": "22.1"
+    },
+    {
+     "a": 208,
+     "mass": "207.976652005",
+     "abundance": "52.4"
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 83,
+   "symbol": "Bi",
+   "name": "Bismuth",
+   "period": 6,
+   "group": 15,
+   "block": "p",
+   "column": 15,
+   "row": 6,
+   "category": "post_transition_metal",
+   "atomicWeight": {
+    "kind": "value",
+    "value": "208.98040",
+    "uncertainty": "0.00001",
+    "abridged": "208.98",
+    "abridgedUncertainty": "0.01"
+   },
+   "electronConfiguration": "[Xe] 4f14 5d10 6s2 6p3",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    18,
+    5
+   ],
+   "oxidationStates": [
+    -3,
+    1,
+    3,
+    5
+   ],
+   "electronegativityPauling": "2.02",
+   "ionizationEnergyKjMol": "702.9454",
+   "atomicRadiusPm": "156",
+   "standardState": "solid",
+   "meltingPointK": "544.7",
+   "boilingPointK": "1837",
+   "density": {
+    "value": "9.78",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "year": 1753
+   },
+   "occurrence": "primordial",
+   "radioactive": true,
+   "isotopes": [
+    {
+     "a": 209,
+     "mass": "208.980398599",
+     "abundance": "100",
+     "halfLife": {
+      "value": "20.1",
+      "unit": "Ey"
+     }
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 84,
+   "symbol": "Po",
+   "name": "Polonium",
+   "period": 6,
+   "group": 16,
+   "block": "p",
+   "column": 16,
+   "row": 6,
+   "category": "post_transition_metal",
+   "atomicWeight": {
+    "kind": "massNumber",
+    "massNumber": 209
+   },
+   "electronConfiguration": "[Xe] 4f14 5d10 6s2 6p4",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    18,
+    6
+   ],
+   "oxidationStates": [
+    -2,
+    2,
+    4,
+    6
+   ],
+   "electronegativityPauling": "2",
+   "ionizationEnergyKjMol": "812.220",
+   "atomicRadiusPm": "168",
+   "standardState": "solid",
+   "meltingPointK": "527",
+   "boilingPointK": "1235",
+   "density": {
+    "value": "9.196",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "year": 1898
+   },
+   "occurrence": "from_decay",
+   "radioactive": true,
+   "isotopes": [
+    {
+     "a": 208,
+     "mass": "207.981246035",
+     "halfLife": {
+      "value": "2.898",
+      "unit": "y"
+     }
+    },
+    {
+     "a": 209,
+     "mass": "208.982430361",
+     "halfLife": {
+      "value": "124",
+      "unit": "y"
+     }
+    },
+    {
+     "a": 210,
+     "mass": "209.982873686",
+     "halfLife": {
+      "value": "138.376",
+      "unit": "d"
+     }
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 85,
+   "symbol": "At",
+   "name": "Astatine",
+   "period": 6,
+   "group": 17,
+   "block": "p",
+   "column": 17,
+   "row": 6,
+   "category": "metalloid",
+   "atomicWeight": {
+    "kind": "massNumber",
+    "massNumber": 210
+   },
+   "electronConfiguration": "[Xe] 4f14 5d10 6s2 6p5",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    18,
+    7
+   ],
+   "oxidationStates": [
+    -1,
+    1,
+    3,
+    5,
+    7
+   ],
+   "electronegativityPauling": "2.2",
+   "ionizationEnergyKjMol": "899.003",
+   "standardState": "solid",
+   "density": {
+    "value": "6.4",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "year": 1940
+   },
+   "occurrence": "from_decay",
+   "radioactive": true,
+   "isotopes": [
+    {
+     "a": 209,
+     "mass": "208.986168701",
+     "halfLife": {
+      "value": "5.42",
+      "unit": "h"
+     }
+    },
+    {
+     "a": 210,
+     "mass": "209.987147423",
+     "halfLife": {
+      "value": "8.1",
+      "unit": "h"
+     }
+    },
+    {
+     "a": 211,
+     "mass": "210.987496226",
+     "halfLife": {
+      "value": "7.214",
+      "unit": "h"
+     }
+    }
+   ],
+   "predicted": [
+    "density"
+   ]
+  },
+  {
+   "z": 86,
+   "symbol": "Rn",
+   "name": "Radon",
+   "period": 6,
+   "group": 18,
+   "block": "p",
+   "column": 18,
+   "row": 6,
+   "category": "noble_gas",
+   "atomicWeight": {
+    "kind": "massNumber",
+    "massNumber": 222
+   },
+   "electronConfiguration": "[Xe] 4f14 5d10 6s2 6p6",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    18,
+    8
+   ],
+   "oxidationStates": [
+    2
+   ],
+   "ionizationEnergyKjMol": "1037.07",
+   "standardState": "gas",
+   "meltingPointK": "202",
+   "boilingPointK": "211.5",
+   "density": {
+    "value": "9.73",
+    "unit": "g/L",
+    "phase": "gas"
+   },
+   "discovery": {
+    "year": 1900
+   },
+   "occurrence": "from_decay",
+   "radioactive": true,
+   "isotopes": [
+    {
+     "a": 210,
+     "mass": "209.989688862",
+     "halfLife": {
+      "value": "2.4",
+      "unit": "h"
+     }
+    },
+    {
+     "a": 211,
+     "mass": "210.990600767",
+     "halfLife": {
+      "value": "14.6",
+      "unit": "h"
+     }
+    },
+    {
+     "a": 222,
+     "mass": "222.017576017",
+     "halfLife": {
+      "value": "3.8215",
+      "unit": "d"
+     }
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 87,
+   "symbol": "Fr",
+   "name": "Francium",
+   "period": 7,
+   "group": 1,
+   "block": "s",
+   "column": 1,
+   "row": 7,
+   "category": "alkali_metal",
+   "atomicWeight": {
+    "kind": "massNumber",
+    "massNumber": 223
+   },
+   "electronConfiguration": "[Rn] 7s1",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    18,
+    8,
+    1
+   ],
+   "oxidationStates": [
+    1
+   ],
+   "electronegativityPauling": "0.7",
+   "ionizationEnergyKjMol": "392.9598",
+   "standardState": "solid",
+   "meltingPointK": "300",
+   "boilingPointK": "950",
+   "density": {
+    "value": "2.9",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "year": 1939
+   },
+   "occurrence": "from_decay",
+   "radioactive": true,
+   "isotopes": [
+    {
+     "a": 212,
+     "mass": "211.99622542",
+     "halfLife": {
+      "value": "20.0",
+      "unit": "min"
+     }
+    },
+    {
+     "a": 222,
+     "mass": "222.017582615",
+     "halfLife": {
+      "value": "14.2",
+      "unit": "min"
+     }
+    },
+    {
+     "a": 223,
+     "mass": "223.019734241",
+     "halfLife": {
+      "value": "22.00",
+      "unit": "min"
+     }
+    }
+   ],
+   "predicted": [
+    "density"
+   ]
+  },
+  {
+   "z": 88,
+   "symbol": "Ra",
+   "name": "Radium",
+   "period": 7,
+   "group": 2,
+   "block": "s",
+   "column": 2,
+   "row": 7,
+   "category": "alkaline_earth_metal",
+   "atomicWeight": {
+    "kind": "massNumber",
+    "massNumber": 226
+   },
+   "electronConfiguration": "[Rn] 7s2",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    18,
+    8,
+    2
+   ],
+   "oxidationStates": [
+    2
+   ],
+   "electronegativityPauling": "0.9",
+   "ionizationEnergyKjMol": "509.29048",
+   "standardState": "solid",
+   "meltingPointK": "973",
+   "boilingPointK": "2010",
+   "density": {
+    "value": "5.5",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "year": 1898
+   },
+   "occurrence": "from_decay",
+   "radioactive": true,
+   "isotopes": [
+    {
+     "a": 225,
+     "mass": "225.023610502",
+     "halfLife": {
+      "value": "14.82",
+      "unit": "d"
+     }
+    },
+    {
+     "a": 226,
+     "mass": "226.025408186",
+     "halfLife": {
+      "value": "1.600",
+      "unit": "ky"
+     }
+    },
+    {
+     "a": 228,
+     "mass": "228.031068574",
+     "halfLife": {
+      "value": "5.75",
+      "unit": "y"
+     }
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 89,
+   "symbol": "Ac",
+   "name": "Actinium",
+   "period": 7,
+   "block": "f",
+   "column": 3,
+   "row": 10,
+   "category": "actinide",
+   "atomicWeight": {
+    "kind": "massNumber",
+    "massNumber": 227
+   },
+   "electronConfiguration": "[Rn] 6d1 7s2",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    18,
+    9,
+    2
+   ],
+   "oxidationStates": [
+    3
+   ],
+   "electronegativityPauling": "1.1",
+   "ionizationEnergyKjMol": "519.1129",
+   "standardState": "solid",
+   "meltingPointK": "1500",
+   "boilingPointK": "3500",
+   "density": {
+    "value": "10.07",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "year": 1899
+   },
+   "occurrence": "from_decay",
+   "radioactive": true,
+   "isotopes": [
+    {
+     "a": 225,
+     "mass": "225.023228601",
+     "halfLife": {
+      "value": "9.9190",
+      "unit": "d"
+     }
+    },
+    {
+     "a": 226,
+     "mass": "226.026096999",
+     "halfLife": {
+      "value": "29.37",
+      "unit": "h"
+     }
+    },
+    {
+     "a": 227,
+     "mass": "227.027750594",
+     "halfLife": {
+      "value": "21.772",
+      "unit": "y"
+     }
+    }
+   ],
+   "predicted": [
+    "meltingPointK",
+    "boilingPointK"
+   ]
+  },
+  {
+   "z": 90,
+   "symbol": "Th",
+   "name": "Thorium",
+   "period": 7,
+   "block": "f",
+   "column": 4,
+   "row": 10,
+   "category": "actinide",
+   "atomicWeight": {
+    "kind": "value",
+    "value": "232.0377",
+    "uncertainty": "0.0004",
+    "abridged": "232.04",
+    "abridgedUncertainty": "0.01"
+   },
+   "electronConfiguration": "[Rn] 6d2 7s2",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    18,
+    10,
+    2
+   ],
+   "oxidationStates": [
+    2,
+    3,
+    4
+   ],
+   "electronegativityPauling": "1.3",
+   "ionizationEnergyKjMol": "608.50",
+   "atomicRadiusPm": "180",
+   "standardState": "solid",
+   "meltingPointK": "2023",
+   "boilingPointK": "5061",
+   "density": {
+    "value": "11.724",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "year": 1829
+   },
+   "occurrence": "primordial",
+   "radioactive": true,
+   "isotopes": [
+    {
+     "a": 230,
+     "mass": "230.033132267",
+     "abundance": "0.02",
+     "halfLife": {
+      "value": "75.4",
+      "unit": "ky"
+     }
+    },
+    {
+     "a": 232,
+     "mass": "232.038053606",
+     "abundance": "99.98",
+     "halfLife": {
+      "value": "14.0",
+      "unit": "Gy"
+     }
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 91,
+   "symbol": "Pa",
+   "name": "Protactinium",
+   "period": 7,
+   "block": "f",
+   "column": 5,
+   "row": 10,
+   "category": "actinide",
+   "atomicWeight": {
+    "kind": "value",
+    "value": "231.03588",
+    "uncertainty": "0.00001",
+    "abridged": "231.04",
+    "abridgedUncertainty": "0.01"
+   },
+   "electronConfiguration": "[Rn] 5f2 6d1 7s2",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    20,
+    9,
+    2
+   ],
+   "oxidationStates": [
+    5
+   ],
+   "electronegativityPauling": "1.5",
+   "ionizationEnergyKjMol": "568",
+   "atomicRadiusPm": "163",
+   "standardState": "solid",
+   "meltingPointK": "1841",
+   "boilingPointK": "4300",
+   "density": {
+    "value": "15.37",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "year": 1917
+   },
+   "occurrence": "from_decay",
+   "radioactive": true,
+   "isotopes": [
+    {
+     "a": 231,
+     "mass": "231.0358825",
+     "abundance": "100",
+     "halfLife": {
+      "value": "32.65",
+      "unit": "ky"
+     }
+    }
+   ],
+   "predicted": [
+    "ionizationEnergyKjMol"
+   ]
+  },
+  {
+   "z": 92,
+   "symbol": "U",
+   "name": "Uranium",
+   "period": 7,
+   "block": "f",
+   "column": 6,
+   "row": 10,
+   "category": "actinide",
+   "atomicWeight": {
+    "kind": "value",
+    "value": "238.02891",
+    "uncertainty": "0.00003",
+    "abridged": "238.03",
+    "abridgedUncertainty": "0.01"
+   },
+   "electronConfiguration": "[Rn] 5f3 6d1 7s2",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    21,
+    9,
+    2
+   ],
+   "oxidationStates": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "electronegativityPauling": "1.38",
+   "ionizationEnergyKjMol": "597.635",
+   "atomicRadiusPm": "156",
+   "standardState": "solid",
+   "meltingPointK": "1405.3",
+   "boilingPointK": "4404",
+   "density": {
+    "value": "19.16",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "year": 1789
+   },
+   "occurrence": "primordial",
+   "radioactive": true,
+   "isotopes": [
+    {
+     "a": 234,
+     "mass": "234.040950296",
+     "abundance": "0.0054",
+     "halfLife": {
+      "value": "245.5",
+      "unit": "ky"
+     }
+    },
+    {
+     "a": 235,
+     "mass": "235.043928117",
+     "abundance": "0.7204",
+     "halfLife": {
+      "value": "704",
+      "unit": "My"
+     }
+    },
+    {
+     "a": 238,
+     "mass": "238.050786936",
+     "abundance": "99.2742",
+     "halfLife": {
+      "value": "4.463",
+      "unit": "Gy"
+     }
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 93,
+   "symbol": "Np",
+   "name": "Neptunium",
+   "period": 7,
+   "block": "f",
+   "column": 7,
+   "row": 10,
+   "category": "actinide",
+   "atomicWeight": {
+    "kind": "massNumber",
+    "massNumber": 237
+   },
+   "electronConfiguration": "[Rn] 5f4 6d1 7s2",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    22,
+    9,
+    2
+   ],
+   "oxidationStates": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "electronegativityPauling": "1.36",
+   "ionizationEnergyKjMol": "604.5393",
+   "atomicRadiusPm": "155",
+   "standardState": "solid",
+   "meltingPointK": "912",
+   "boilingPointK": "4447",
+   "density": {
+    "value": "20.45",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "year": 1940
+   },
+   "occurrence": "from_decay",
+   "radioactive": true,
+   "isotopes": [
+    {
+     "a": 235,
+     "mass": "235.044061518",
+     "halfLife": {
+      "value": "396.1",
+      "unit": "d"
+     }
+    },
+    {
+     "a": 236,
+     "mass": "236.046568296",
+     "halfLife": {
+      "value": "153",
+      "unit": "ky"
+     }
+    },
+    {
+     "a": 237,
+     "mass": "237.04817164",
+     "halfLife": {
+      "value": "2.144",
+      "unit": "My"
+     }
+    }
+   ],
+   "predicted": [
+    "boilingPointK"
+   ]
+  },
+  {
+   "z": 94,
+   "symbol": "Pu",
+   "name": "Plutonium",
+   "period": 7,
+   "block": "f",
+   "column": 8,
+   "row": 10,
+   "category": "actinide",
+   "atomicWeight": {
+    "kind": "massNumber",
+    "massNumber": 244
+   },
+   "electronConfiguration": "[Rn] 5f6 7s2",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    24,
+    8,
+    2
+   ],
+   "oxidationStates": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "electronegativityPauling": "1.28",
+   "ionizationEnergyKjMol": "581.397",
+   "atomicRadiusPm": "159",
+   "standardState": "solid",
+   "meltingPointK": "912.5",
+   "boilingPointK": "3505",
+   "density": {
+    "value": "19.816",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "year": 1940
+   },
+   "occurrence": "from_decay",
+   "radioactive": true,
+   "isotopes": [
+    {
+     "a": 239,
+     "mass": "239.052161596",
+     "halfLife": {
+      "value": "24.11",
+      "unit": "ky"
+     }
+    },
+    {
+     "a": 242,
+     "mass": "242.058740979",
+     "halfLife": {
+      "value": "375",
+      "unit": "ky"
+     }
+    },
+    {
+     "a": 244,
+     "mass": "244.064204401",
+     "halfLife": {
+      "value": "81.3",
+      "unit": "My"
+     }
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 95,
+   "symbol": "Am",
+   "name": "Americium",
+   "period": 7,
+   "block": "f",
+   "column": 9,
+   "row": 10,
+   "category": "actinide",
+   "atomicWeight": {
+    "kind": "massNumber",
+    "massNumber": 243
+   },
+   "electronConfiguration": "[Rn] 5f7 7s2",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    25,
+    8,
+    2
+   ],
+   "oxidationStates": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "electronegativityPauling": "1.3",
+   "ionizationEnergyKjMol": "576.385",
+   "atomicRadiusPm": "173",
+   "standardState": "solid",
+   "meltingPointK": "1449",
+   "boilingPointK": "2880",
+   "density": {
+    "value": "13.67",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "year": 1944
+   },
+   "occurrence": "synthetic",
+   "radioactive": true,
+   "isotopes": [
+    {
+     "a": 240,
+     "mass": "240.055298374",
+     "halfLife": {
+      "value": "50.8",
+      "unit": "h"
+     }
+    },
+    {
+     "a": 241,
+     "mass": "241.056827343",
+     "halfLife": {
+      "value": "432.6",
+      "unit": "y"
+     }
+    },
+    {
+     "a": 243,
+     "mass": "243.061379889",
+     "halfLife": {
+      "value": "7.350",
+      "unit": "ky"
+     }
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 96,
+   "symbol": "Cm",
+   "name": "Curium",
+   "period": 7,
+   "block": "f",
+   "column": 10,
+   "row": 10,
+   "category": "actinide",
+   "atomicWeight": {
+    "kind": "massNumber",
+    "massNumber": 247
+   },
+   "electronConfiguration": "[Rn] 5f7 6d1 7s2",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    25,
+    9,
+    2
+   ],
+   "oxidationStates": [
+    2,
+    3,
+    4
+   ],
+   "electronegativityPauling": "1.3",
+   "ionizationEnergyKjMol": "578.1634",
+   "atomicRadiusPm": "174",
+   "standardState": "solid",
+   "meltingPointK": "1613",
+   "boilingPointK": "3383",
+   "density": {
+    "value": "13.51",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "year": 1944
+   },
+   "occurrence": "synthetic",
+   "radioactive": true,
+   "isotopes": [
+    {
+     "a": 245,
+     "mass": "245.065491047",
+     "halfLife": {
+      "value": "8.25",
+      "unit": "ky"
+     }
+    },
+    {
+     "a": 247,
+     "mass": "247.070352678",
+     "halfLife": {
+      "value": "15.6",
+      "unit": "My"
+     }
+    },
+    {
+     "a": 248,
+     "mass": "248.072349086",
+     "halfLife": {
+      "value": "348",
+      "unit": "ky"
+     }
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 97,
+   "symbol": "Bk",
+   "name": "Berkelium",
+   "period": 7,
+   "block": "f",
+   "column": 11,
+   "row": 10,
+   "category": "actinide",
+   "atomicWeight": {
+    "kind": "massNumber",
+    "massNumber": 247
+   },
+   "electronConfiguration": "[Rn] 5f9 7s2",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    27,
+    8,
+    2
+   ],
+   "oxidationStates": [
+    3,
+    4
+   ],
+   "electronegativityPauling": "1.3",
+   "ionizationEnergyKjMol": "598.002",
+   "atomicRadiusPm": "170",
+   "standardState": "solid",
+   "meltingPointK": "1259",
+   "boilingPointK": "2900",
+   "density": {
+    "value": "14.78",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "year": 1949
+   },
+   "occurrence": "synthetic",
+   "radioactive": true,
+   "isotopes": [
+    {
+     "a": 245,
+     "mass": "245.066359814",
+     "halfLife": {
+      "value": "4.95",
+      "unit": "d"
+     }
+    },
+    {
+     "a": 247,
+     "mass": "247.070305889",
+     "halfLife": {
+      "value": "1.38",
+      "unit": "ky"
+     }
+    },
+    {
+     "a": 249,
+     "mass": "249.074983118",
+     "halfLife": {
+      "value": "327.2",
+      "unit": "d"
+     }
+    }
+   ],
+   "predicted": []
+  },
+  {
+   "z": 98,
+   "symbol": "Cf",
+   "name": "Californium",
+   "period": 7,
+   "block": "f",
+   "column": 12,
+   "row": 10,
+   "category": "actinide",
+   "atomicWeight": {
+    "kind": "massNumber",
+    "massNumber": 251
+   },
+   "electronConfiguration": "[Rn] 5f10 7s2",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    28,
+    8,
+    2
+   ],
+   "oxidationStates": [
+    2,
+    3,
+    4
+   ],
+   "electronegativityPauling": "1.3",
+   "ionizationEnergyKjMol": "606.1091",
+   "standardState": "solid",
+   "meltingPointK": "1173",
+   "boilingPointK": "1743",
+   "density": {
+    "value": "15.1",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "year": 1950
+   },
+   "occurrence": "synthetic",
+   "radioactive": true,
+   "isotopes": [
+    {
+     "a": 249,
+     "mass": "249.074850428",
+     "halfLife": {
+      "value": "351",
+      "unit": "y"
+     }
+    },
+    {
+     "a": 250,
+     "mass": "250.076404494",
+     "halfLife": {
+      "value": "13.08",
+      "unit": "y"
+     }
+    },
+    {
+     "a": 251,
+     "mass": "251.079587171",
+     "halfLife": {
+      "value": "898",
+      "unit": "y"
+     }
+    }
+   ],
+   "predicted": [
+    "boilingPointK"
+   ]
+  },
+  {
+   "z": 99,
+   "symbol": "Es",
+   "name": "Einsteinium",
+   "period": 7,
+   "block": "f",
+   "column": 13,
+   "row": 10,
+   "category": "actinide",
+   "atomicWeight": {
+    "kind": "massNumber",
+    "massNumber": 252
+   },
+   "electronConfiguration": "[Rn] 5f11 7s2",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    29,
+    8,
+    2
+   ],
+   "oxidationStates": [
+    2,
+    3,
+    4
+   ],
+   "electronegativityPauling": "1.3",
+   "ionizationEnergyKjMol": "614.457",
+   "standardState": "solid",
+   "meltingPointK": "1133",
+   "boilingPointK": "1269",
+   "density": {
+    "value": "13.5",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "year": 1952
+   },
+   "occurrence": "synthetic",
+   "radioactive": true,
+   "isotopes": [
+    {
+     "a": 252,
+     "mass": "252.082979173",
+     "halfLife": {
+      "value": "471.7",
+      "unit": "d"
+     }
+    },
+    {
+     "a": 254,
+     "mass": "254.088024337",
+     "halfLife": {
+      "value": "275.7",
+      "unit": "d"
+     }
+    },
+    {
+     "a": 255,
+     "mass": "255.090273504",
+     "halfLife": {
+      "value": "39.8",
+      "unit": "d"
+     }
+    }
+   ],
+   "predicted": [
+    "boilingPointK",
+    "density"
+   ]
+  },
+  {
+   "z": 100,
+   "symbol": "Fm",
+   "name": "Fermium",
+   "period": 7,
+   "block": "f",
+   "column": 14,
+   "row": 10,
+   "category": "actinide",
+   "atomicWeight": {
+    "kind": "massNumber",
+    "massNumber": 257
+   },
+   "electronConfiguration": "[Rn] 5f12 7s2",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    30,
+    8,
+    2
+   ],
+   "oxidationStates": [
+    2,
+    3
+   ],
+   "electronegativityPauling": "1.3",
+   "ionizationEnergyKjMol": "630",
+   "standardState": "solid",
+   "meltingPointK": "1800",
+   "discovery": {
+    "year": 1952
+   },
+   "occurrence": "synthetic",
+   "radioactive": true,
+   "isotopes": [
+    {
+     "a": 252,
+     "mass": "252.082466019",
+     "halfLife": {
+      "value": "25.39",
+      "unit": "h"
+     }
+    },
+    {
+     "a": 253,
+     "mass": "253.085180945",
+     "halfLife": {
+      "value": "3.00",
+      "unit": "d"
+     }
+    },
+    {
+     "a": 257,
+     "mass": "257.095105419",
+     "halfLife": {
+      "value": "100.5",
+      "unit": "d"
+     }
+    }
+   ],
+   "predicted": [
+    "ionizationEnergyKjMol",
+    "standardState",
+    "meltingPointK"
+   ]
+  },
+  {
+   "z": 101,
+   "symbol": "Md",
+   "name": "Mendelevium",
+   "period": 7,
+   "block": "f",
+   "column": 15,
+   "row": 10,
+   "category": "actinide",
+   "atomicWeight": {
+    "kind": "massNumber",
+    "massNumber": 258
+   },
+   "electronConfiguration": "[Rn] 5f13 7s2",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    31,
+    8,
+    2
+   ],
+   "oxidationStates": [
+    2,
+    3
+   ],
+   "electronegativityPauling": "1.3",
+   "ionizationEnergyKjMol": "635",
+   "standardState": "solid",
+   "meltingPointK": "1100",
+   "discovery": {
+    "year": 1955
+   },
+   "occurrence": "synthetic",
+   "radioactive": true,
+   "isotopes": [
+    {
+     "a": 257,
+     "mass": "257.095537343",
+     "halfLife": {
+      "value": "5.52",
+      "unit": "h"
+     }
+    },
+    {
+     "a": 258,
+     "mass": "258.098433634",
+     "halfLife": {
+      "value": "51.59",
+      "unit": "d"
+     }
+    },
+    {
+     "a": 260,
+     "mass": "260.103650",
+     "halfLife": {
+      "value": "27.8",
+      "unit": "d"
+     }
+    }
+   ],
+   "predicted": [
+    "ionizationEnergyKjMol",
+    "standardState",
+    "meltingPointK"
+   ]
+  },
+  {
+   "z": 102,
+   "symbol": "No",
+   "name": "Nobelium",
+   "period": 7,
+   "block": "f",
+   "column": 16,
+   "row": 10,
+   "category": "actinide",
+   "atomicWeight": {
+    "kind": "massNumber",
+    "massNumber": 259
+   },
+   "electronConfiguration": "[Rn] 5f14 7s2",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    32,
+    8,
+    2
+   ],
+   "oxidationStates": [
+    2,
+    3
+   ],
+   "electronegativityPauling": "1.3",
+   "ionizationEnergyKjMol": "639.332",
+   "standardState": "solid",
+   "meltingPointK": "1100",
+   "discovery": {
+    "year": 1958
+   },
+   "occurrence": "synthetic",
+   "radioactive": true,
+   "isotopes": [
+    {
+     "a": 253,
+     "mass": "253.09056278",
+     "halfLife": {
+      "value": "1.57",
+      "unit": "min"
+     }
+    },
+    {
+     "a": 255,
+     "mass": "255.093196439",
+     "halfLife": {
+      "value": "3.52",
+      "unit": "min"
+     }
+    },
+    {
+     "a": 259,
+     "mass": "259.100998364",
+     "halfLife": {
+      "value": "58",
+      "unit": "min"
+     }
+    }
+   ],
+   "predicted": [
+    "standardState",
+    "meltingPointK"
+   ]
+  },
+  {
+   "z": 103,
+   "symbol": "Lr",
+   "name": "Lawrencium",
+   "period": 7,
+   "block": "f",
+   "column": 17,
+   "row": 10,
+   "category": "actinide",
+   "atomicWeight": {
+    "kind": "massNumber",
+    "massNumber": 266
+   },
+   "electronConfiguration": "[Rn] 5f14 7s2 7p1",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    32,
+    8,
+    3
+   ],
+   "oxidationStates": [
+    3
+   ],
+   "electronegativityPauling": "1.3",
+   "ionizationEnergyKjMol": "479",
+   "standardState": "solid",
+   "meltingPointK": "1900",
+   "discovery": {
+    "year": 1961
+   },
+   "occurrence": "synthetic",
+   "radioactive": true,
+   "isotopes": [
+    {
+     "a": 260,
+     "mass": "260.105504",
+     "halfLife": {
+      "value": "3.0",
+      "unit": "min"
+     }
+    },
+    {
+     "a": 261,
+     "mass": "261.106879",
+     "halfLife": {
+      "value": "39",
+      "unit": "min"
+     }
+    },
+    {
+     "a": 266,
+     "mass": "266.119874",
+     "halfLife": {
+      "value": "22",
+      "unit": "h"
+     }
+    }
+   ],
+   "predicted": [
+    "standardState",
+    "meltingPointK"
+   ]
+  },
+  {
+   "z": 104,
+   "symbol": "Rf",
+   "name": "Rutherfordium",
+   "period": 7,
+   "group": 4,
+   "block": "d",
+   "column": 4,
+   "row": 7,
+   "category": "transition_metal",
+   "atomicWeight": {
+    "kind": "massNumber",
+    "massNumber": 267
+   },
+   "electronConfiguration": "[Rn] 5f14 6d2 7s2",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    32,
+    10,
+    2
+   ],
+   "ionizationEnergyKjMol": "581",
+   "meltingPointK": "2400",
+   "boilingPointK": "5800",
+   "discovery": {
+    "year": 1964
+   },
+   "occurrence": "synthetic",
+   "radioactive": true,
+   "isotopes": [
+    {
+     "a": 263,
+     "mass": "263.112461",
+     "halfLife": {
+      "value": "11",
+      "unit": "min"
+     }
+    },
+    {
+     "a": 265,
+     "mass": "265.116683",
+     "halfLife": {
+      "value": "1.6",
+      "unit": "min"
+     }
+    },
+    {
+     "a": 267,
+     "mass": "267.121787",
+     "halfLife": {
+      "value": "2.5",
+      "unit": "h"
+     }
+    }
+   ],
+   "predicted": [
+    "ionizationEnergyKjMol",
+    "meltingPointK",
+    "boilingPointK"
+   ]
+  },
+  {
+   "z": 105,
+   "symbol": "Db",
+   "name": "Dubnium",
+   "period": 7,
+   "group": 5,
+   "block": "d",
+   "column": 5,
+   "row": 7,
+   "category": "transition_metal",
+   "atomicWeight": {
+    "kind": "massNumber",
+    "massNumber": 268
+   },
+   "electronConfiguration": "[Rn] 5f14 6d3 7s2",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    32,
+    11,
+    2
+   ],
+   "ionizationEnergyKjMol": "660",
+   "atomicRadiusPm": "139",
+   "discovery": {
+    "year": 1967
+   },
+   "occurrence": "synthetic",
+   "radioactive": true,
+   "isotopes": [
+    {
+     "a": 267,
+     "mass": "267.122399",
+     "halfLife": {
+      "value": "2.0",
+      "unit": "h"
+     }
+    },
+    {
+     "a": 268,
+     "mass": "268.125669",
+     "halfLife": {
+      "value": "29",
+      "unit": "h"
+     }
+    },
+    {
+     "a": 270,
+     "mass": "270.131399",
+     "halfLife": {
+      "value": "1.7",
+      "unit": "h"
+     }
+    }
+   ],
+   "predicted": [
+    "ionizationEnergyKjMol",
+    "atomicRadiusPm"
+   ]
+  },
+  {
+   "z": 106,
+   "symbol": "Sg",
+   "name": "Seaborgium",
+   "period": 7,
+   "group": 6,
+   "block": "d",
+   "column": 6,
+   "row": 7,
+   "category": "transition_metal",
+   "atomicWeight": {
+    "kind": "massNumber",
+    "massNumber": 269
+   },
+   "electronConfiguration": "[Rn] 5f14 6d4 7s2",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    32,
+    12,
+    2
+   ],
+   "ionizationEnergyKjMol": "750",
+   "atomicRadiusPm": "132",
+   "discovery": {
+    "year": 1974
+   },
+   "occurrence": "synthetic",
+   "radioactive": true,
+   "isotopes": [
+    {
+     "a": 267,
+     "mass": "267.124323",
+     "halfLife": {
+      "value": "1.8",
+      "unit": "min"
+     }
+    },
+    {
+     "a": 269,
+     "mass": "269.128495",
+     "halfLife": {
+      "value": "5",
+      "unit": "min"
+     }
+    },
+    {
+     "a": 271,
+     "mass": "271.133782",
+     "halfLife": {
+      "value": "2.2",
+      "unit": "min"
+     }
+    }
+   ],
+   "predicted": [
+    "ionizationEnergyKjMol",
+    "atomicRadiusPm"
+   ]
+  },
+  {
+   "z": 107,
+   "symbol": "Bh",
+   "name": "Bohrium",
+   "period": 7,
+   "group": 7,
+   "block": "d",
+   "column": 7,
+   "row": 7,
+   "category": "transition_metal",
+   "atomicWeight": {
+    "kind": "massNumber",
+    "massNumber": 270
+   },
+   "electronConfiguration": "[Rn] 5f14 6d5 7s2",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    32,
+    13,
+    2
+   ],
+   "ionizationEnergyKjMol": "740",
+   "atomicRadiusPm": "128",
+   "discovery": {
+    "year": 1976
+   },
+   "occurrence": "synthetic",
+   "radioactive": true,
+   "isotopes": [
+    {
+     "a": 267,
+     "mass": "267.127499",
+     "halfLife": {
+      "value": "22",
+      "unit": "s"
+     }
+    },
+    {
+     "a": 270,
+     "mass": "270.133366",
+     "halfLife": {
+      "value": "3.8",
+      "unit": "min"
+     }
+    },
+    {
+     "a": 274,
+     "mass": "274.143599",
+     "halfLife": {
+      "value": "57",
+      "unit": "s"
+     }
+    }
+   ],
+   "predicted": [
+    "ionizationEnergyKjMol",
+    "atomicRadiusPm"
+   ]
+  },
+  {
+   "z": 108,
+   "symbol": "Hs",
+   "name": "Hassium",
+   "period": 7,
+   "group": 8,
+   "block": "d",
+   "column": 8,
+   "row": 7,
+   "category": "transition_metal",
+   "atomicWeight": {
+    "kind": "massNumber",
+    "massNumber": 269
+   },
+   "electronConfiguration": "[Rn] 5f14 6d6 7s2",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    32,
+    14,
+    2
+   ],
+   "ionizationEnergyKjMol": "730",
+   "atomicRadiusPm": "126",
+   "discovery": {
+    "year": 1984
+   },
+   "occurrence": "synthetic",
+   "radioactive": true,
+   "isotopes": [
+    {
+     "a": 268,
+     "mass": "268.132011",
+     "halfLife": {
+      "value": "1.4",
+      "unit": "s"
+     }
+    },
+    {
+     "a": 269,
+     "mass": "269.133649",
+     "halfLife": {
+      "value": "15",
+      "unit": "s"
+     }
+    },
+    {
+     "a": 270,
+     "mass": "270.134313",
+     "halfLife": {
+      "value": "9",
+      "unit": "s"
+     }
+    }
+   ],
+   "predicted": [
+    "ionizationEnergyKjMol",
+    "atomicRadiusPm"
+   ]
+  },
+  {
+   "z": 109,
+   "symbol": "Mt",
+   "name": "Meitnerium",
+   "period": 7,
+   "group": 9,
+   "block": "d",
+   "column": 9,
+   "row": 7,
+   "category": "unknown",
+   "atomicWeight": {
+    "kind": "massNumber",
+    "massNumber": 278
+   },
+   "electronConfiguration": "[Rn] 5f14 6d7 7s2",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    32,
+    15,
+    2
+   ],
+   "ionizationEnergyKjMol": "800",
+   "atomicRadiusPm": "128",
+   "discovery": {
+    "year": 1982
+   },
+   "occurrence": "synthetic",
+   "radioactive": true,
+   "isotopes": [
+    {
+     "a": 270,
+     "mass": "270.140322",
+     "halfLife": {
+      "value": "800",
+      "unit": "ms"
+     }
+    },
+    {
+     "a": 274,
+     "mass": "274.147343",
+     "halfLife": {
+      "value": "850",
+      "unit": "ms"
+     }
+    },
+    {
+     "a": 278,
+     "mass": "278.156487",
+     "halfLife": {
+      "value": "6",
+      "unit": "s"
+     }
+    }
+   ],
+   "predicted": [
+    "electronConfiguration",
+    "shells",
+    "ionizationEnergyKjMol",
+    "atomicRadiusPm"
+   ]
+  },
+  {
+   "z": 110,
+   "symbol": "Ds",
+   "name": "Darmstadtium",
+   "period": 7,
+   "group": 10,
+   "block": "d",
+   "column": 10,
+   "row": 7,
+   "category": "unknown",
+   "atomicWeight": {
+    "kind": "massNumber",
+    "massNumber": 281
+   },
+   "electronConfiguration": "[Rn] 5f14 6d8 7s2",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    32,
+    16,
+    2
+   ],
+   "ionizationEnergyKjMol": "960",
+   "atomicRadiusPm": "132",
+   "discovery": {
+    "year": 1994
+   },
+   "occurrence": "synthetic",
+   "radioactive": true,
+   "isotopes": [
+    {
+     "a": 271,
+     "mass": "271.145951",
+     "halfLife": {
+      "value": "144",
+      "unit": "ms"
+     }
+    },
+    {
+     "a": 279,
+     "mass": "279.159984",
+     "halfLife": {
+      "value": "210",
+      "unit": "ms"
+     }
+    },
+    {
+     "a": 281,
+     "mass": "281.164545",
+     "halfLife": {
+      "value": "14",
+      "unit": "s"
+     }
+    }
+   ],
+   "predicted": [
+    "electronConfiguration",
+    "shells",
+    "ionizationEnergyKjMol",
+    "atomicRadiusPm"
+   ]
+  },
+  {
+   "z": 111,
+   "symbol": "Rg",
+   "name": "Roentgenium",
+   "period": 7,
+   "group": 11,
+   "block": "d",
+   "column": 11,
+   "row": 7,
+   "category": "unknown",
+   "atomicWeight": {
+    "kind": "massNumber",
+    "massNumber": 282
+   },
+   "electronConfiguration": "[Rn] 5f14 6d9 7s2",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    32,
+    17,
+    2
+   ],
+   "ionizationEnergyKjMol": "1020",
+   "atomicRadiusPm": "138",
+   "discovery": {
+    "year": 1994
+   },
+   "occurrence": "synthetic",
+   "radioactive": true,
+   "isotopes": [
+    {
+     "a": 280,
+     "mass": "280.165204",
+     "halfLife": {
+      "value": "4.3",
+      "unit": "s"
+     }
+    },
+    {
+     "a": 281,
+     "mass": "281.166757",
+     "halfLife": {
+      "value": "19",
+      "unit": "s"
+     }
+    },
+    {
+     "a": 282,
+     "mass": "282.169343",
+     "halfLife": {
+      "value": "130",
+      "unit": "s"
+     }
+    }
+   ],
+   "predicted": [
+    "electronConfiguration",
+    "shells",
+    "ionizationEnergyKjMol",
+    "atomicRadiusPm"
+   ]
+  },
+  {
+   "z": 112,
+   "symbol": "Cn",
+   "name": "Copernicium",
+   "period": 7,
+   "group": 12,
+   "block": "d",
+   "column": 12,
+   "row": 7,
+   "category": "unknown",
+   "atomicWeight": {
+    "kind": "massNumber",
+    "massNumber": 285
+   },
+   "electronConfiguration": "[Rn] 5f14 6d10 7s2",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    32,
+    18,
+    2
+   ],
+   "ionizationEnergyKjMol": "1200",
+   "atomicRadiusPm": "147",
+   "meltingPointK": "283",
+   "boilingPointK": "340",
+   "discovery": {
+    "year": 1996
+   },
+   "occurrence": "synthetic",
+   "radioactive": true,
+   "isotopes": [
+    {
+     "a": 281,
+     "mass": "281.169563",
+     "halfLife": {
+      "value": "180",
+      "unit": "ms"
+     }
+    },
+    {
+     "a": 283,
+     "mass": "283.173202",
+     "halfLife": {
+      "value": "4.7",
+      "unit": "s"
+     }
+    },
+    {
+     "a": 285,
+     "mass": "285.177227",
+     "halfLife": {
+      "value": "30",
+      "unit": "s"
+     }
+    }
+   ],
+   "predicted": [
+    "electronConfiguration",
+    "shells",
+    "ionizationEnergyKjMol",
+    "atomicRadiusPm",
+    "meltingPointK",
+    "boilingPointK"
+   ]
+  },
+  {
+   "z": 113,
+   "symbol": "Nh",
+   "name": "Nihonium",
+   "period": 7,
+   "group": 13,
+   "block": "p",
+   "column": 13,
+   "row": 7,
+   "category": "unknown",
+   "atomicWeight": {
+    "kind": "massNumber",
+    "massNumber": 286
+   },
+   "electronConfiguration": "[Rn] 5f14 6d10 7s2 7p1",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    32,
+    18,
+    3
+   ],
+   "ionizationEnergyKjMol": "705",
+   "atomicRadiusPm": "170",
+   "meltingPointK": "700",
+   "boilingPointK": "1430",
+   "discovery": {
+    "year": 2004
+   },
+   "occurrence": "synthetic",
+   "radioactive": true,
+   "isotopes": [
+    {
+     "a": 284,
+     "mass": "284.178843",
+     "halfLife": {
+      "value": "0.97",
+      "unit": "s"
+     }
+    },
+    {
+     "a": 285,
+     "mass": "285.180106",
+     "halfLife": {
+      "value": "4.6",
+      "unit": "s"
+     }
+    },
+    {
+     "a": 286,
+     "mass": "286.182456",
+     "halfLife": {
+      "value": "12",
+      "unit": "s"
+     }
+    }
+   ],
+   "predicted": [
+    "electronConfiguration",
+    "shells",
+    "ionizationEnergyKjMol",
+    "atomicRadiusPm",
+    "meltingPointK",
+    "boilingPointK"
+   ]
+  },
+  {
+   "z": 114,
+   "symbol": "Fl",
+   "name": "Flerovium",
+   "period": 7,
+   "group": 14,
+   "block": "p",
+   "column": 14,
+   "row": 7,
+   "category": "unknown",
+   "atomicWeight": {
+    "kind": "massNumber",
+    "massNumber": 289
+   },
+   "electronConfiguration": "[Rn] 5f14 6d10 7s2 7p2",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    32,
+    18,
+    4
+   ],
+   "ionizationEnergyKjMol": "824",
+   "atomicRadiusPm": "180",
+   "meltingPointK": "284",
+   "discovery": {
+    "year": 2004
+   },
+   "occurrence": "synthetic",
+   "radioactive": true,
+   "isotopes": [
+    {
+     "a": 287,
+     "mass": "287.186720",
+     "halfLife": {
+      "value": "510",
+      "unit": "ms"
+     }
+    },
+    {
+     "a": 288,
+     "mass": "288.187781",
+     "halfLife": {
+      "value": "653",
+      "unit": "ms"
+     }
+    },
+    {
+     "a": 289,
+     "mass": "289.190517",
+     "halfLife": {
+      "value": "2.1",
+      "unit": "s"
+     }
+    }
+   ],
+   "predicted": [
+    "electronConfiguration",
+    "shells",
+    "ionizationEnergyKjMol",
+    "atomicRadiusPm",
+    "meltingPointK"
+   ]
+  },
+  {
+   "z": 115,
+   "symbol": "Mc",
+   "name": "Moscovium",
+   "period": 7,
+   "group": 15,
+   "block": "p",
+   "column": 15,
+   "row": 7,
+   "category": "unknown",
+   "atomicWeight": {
+    "kind": "massNumber",
+    "massNumber": 290
+   },
+   "electronConfiguration": "[Rn] 5f14 6d10 7s2 7p3",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    32,
+    18,
+    5
+   ],
+   "ionizationEnergyKjMol": "537",
+   "atomicRadiusPm": "187",
+   "meltingPointK": "670",
+   "boilingPointK": "1400",
+   "discovery": {
+    "year": 2009
+   },
+   "occurrence": "synthetic",
+   "radioactive": true,
+   "isotopes": [
+    {
+     "a": 288,
+     "mass": "288.192879",
+     "halfLife": {
+      "value": "177",
+      "unit": "ms"
+     }
+    },
+    {
+     "a": 289,
+     "mass": "289.193971",
+     "halfLife": {
+      "value": "410",
+      "unit": "ms"
+     }
+    },
+    {
+     "a": 290,
+     "mass": "290.196235",
+     "halfLife": {
+      "value": "840",
+      "unit": "ms"
+     }
+    }
+   ],
+   "predicted": [
+    "electronConfiguration",
+    "shells",
+    "ionizationEnergyKjMol",
+    "atomicRadiusPm",
+    "meltingPointK",
+    "boilingPointK"
+   ]
+  },
+  {
+   "z": 116,
+   "symbol": "Lv",
+   "name": "Livermorium",
+   "period": 7,
+   "group": 16,
+   "block": "p",
+   "column": 16,
+   "row": 7,
+   "category": "unknown",
+   "atomicWeight": {
+    "kind": "massNumber",
+    "massNumber": 293
+   },
+   "electronConfiguration": "[Rn] 5f14 6d10 7s2 7p4",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    32,
+    18,
+    6
+   ],
+   "ionizationEnergyKjMol": "720",
+   "atomicRadiusPm": "183",
+   "meltingPointK": "708.5",
+   "boilingPointK": "1085",
+   "discovery": {
+    "year": 2004
+   },
+   "occurrence": "synthetic",
+   "radioactive": true,
+   "isotopes": [
+    {
+     "a": 291,
+     "mass": "291.201014",
+     "halfLife": {
+      "value": "26",
+      "unit": "ms"
+     }
+    },
+    {
+     "a": 292,
+     "mass": "292.201969",
+     "halfLife": {
+      "value": "16",
+      "unit": "ms"
+     }
+    },
+    {
+     "a": 293,
+     "mass": "293.204583",
+     "halfLife": {
+      "value": "70",
+      "unit": "ms"
+     }
+    }
+   ],
+   "predicted": [
+    "electronConfiguration",
+    "shells",
+    "ionizationEnergyKjMol",
+    "atomicRadiusPm",
+    "meltingPointK",
+    "boilingPointK"
+   ]
+  },
+  {
+   "z": 117,
+   "symbol": "Ts",
+   "name": "Tennessine",
+   "period": 7,
+   "group": 17,
+   "block": "p",
+   "column": 17,
+   "row": 7,
+   "category": "unknown",
+   "atomicWeight": {
+    "kind": "massNumber",
+    "massNumber": 294
+   },
+   "electronConfiguration": "[Rn] 5f14 6d10 7s2 7p5",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    32,
+    18,
+    7
+   ],
+   "ionizationEnergyKjMol": "740",
+   "atomicRadiusPm": "138",
+   "meltingPointK": "723",
+   "boilingPointK": "883",
+   "discovery": {
+    "year": 2009
+   },
+   "occurrence": "synthetic",
+   "radioactive": true,
+   "isotopes": [
+    {
+     "a": 293,
+     "mass": "293.208727",
+     "halfLife": {
+      "value": "25",
+      "unit": "ms"
+     }
+    },
+    {
+     "a": 294,
+     "mass": "294.210840",
+     "halfLife": {
+      "value": "70",
+      "unit": "ms"
+     }
+    }
+   ],
+   "predicted": [
+    "electronConfiguration",
+    "shells",
+    "ionizationEnergyKjMol",
+    "atomicRadiusPm",
+    "meltingPointK",
+    "boilingPointK"
+   ]
+  },
+  {
+   "z": 118,
+   "symbol": "Og",
+   "name": "Oganesson",
+   "period": 7,
+   "group": 18,
+   "block": "p",
+   "column": 18,
+   "row": 7,
+   "category": "unknown",
+   "atomicWeight": {
+    "kind": "massNumber",
+    "massNumber": 294
+   },
+   "electronConfiguration": "[Rn] 5f14 6d10 7s2 7p6",
+   "shells": [
+    2,
+    8,
+    18,
+    32,
+    32,
+    18,
+    8
+   ],
+   "ionizationEnergyKjMol": "840",
+   "atomicRadiusPm": "152",
+   "standardState": "solid",
+   "meltingPointK": "325",
+   "boilingPointK": "450",
+   "density": {
+    "value": "5.7",
+    "unit": "g/cm3",
+    "phase": "solid"
+   },
+   "discovery": {
+    "year": 2002
+   },
+   "occurrence": "synthetic",
+   "radioactive": true,
+   "isotopes": [
+    {
+     "a": 294,
+     "mass": "294.213979",
+     "halfLife": {
+      "value": "0.7",
+      "unit": "ms"
+     }
+    }
+   ],
+   "predicted": [
+    "electronConfiguration",
+    "shells",
+    "ionizationEnergyKjMol",
+    "atomicRadiusPm",
+    "standardState",
+    "meltingPointK",
+    "boilingPointK",
+    "density"
+   ]
+  }
+ ]
+}
